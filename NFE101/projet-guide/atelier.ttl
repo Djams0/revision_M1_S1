@@ -1,0 +1,21 @@
+@prefix ex: <https://example.org/obda#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/obda> a owl:Ontology .
+
+ex:Ligne a owl:Class .
+ex:Trajet a owl:Class .
+
+ex:surLigne a owl:ObjectProperty ;
+    rdfs:domain ex:Trajet ;
+    rdfs:range ex:Ligne .
+
+ex:nomLigne a owl:DatatypeProperty ;
+    rdfs:domain ex:Ligne ;
+    rdfs:range xsd:string .
+
+ex:dureeMinutes a owl:DatatypeProperty ;
+    rdfs:domain ex:Trajet ;
+    rdfs:range xsd:integer .
