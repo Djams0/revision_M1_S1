@@ -1,0 +1,3 @@
+# Originaux COG 2026
+Insee — [source](https://www.insee.fr/fr/information/8740222), [licence et catalogue](https://www.data.gouv.fr/datasets/code-officiel-geographique-1), Licence Ouverte. Extraits octet pour octet de l'archive officielle au 20/12/2026 : régions et départements. SHA256 ZIP : `5c037e2977c9d476cfe2e7b7f923bbe09a87cbe448c59e492a71ef6a917aa53f`.
+Communes à récupérer via [instructions de téléchargement](../README.md) ; tout le CSV a été inspecté pour entêtes et tailles mais pas commité (3,6 Mo). Ne pas éditer les originaux. [Exemple](../../../02_Exemple_Corrige_Complet/02_Datasets/README.md).

@@ -1,0 +1,10 @@
+-- Contrôler les données importées, pas seulement la présence des tables.
+-- Adapte chaque requête à ton schéma avant de supprimer les commentaires :
+-- SELECT COUNT(*) FROM nom_table;
+-- SELECT id, COUNT(*) FROM nom_table GROUP BY id HAVING COUNT(*) > 1;
+-- SELECT e.id FROM enfant e LEFT JOIN parent p ON e.parent_id=p.id WHERE p.id IS NULL;
+-- SELECT e.id,p.nom FROM enfant e JOIN parent p ON e.parent_id=p.id LIMIT 10;
+-- TODO : exécute trois contrôles ; indique nombres réels dans le journal.
+-- Attendus : aucun doublon de PK, aucune ligne orpheline, jointure cohérente.
+-- Correction : ../../02_Exemple_Corrige_Complet/03_Base_de_donnees/controle.sql
+-- Suite : ../04_Ontologie/README.md

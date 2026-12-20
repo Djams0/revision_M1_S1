@@ -1,0 +1,10 @@
+-- Pourquoi : remplir les tables à partir de tes données publiques, sans les inventer.
+-- Avant : exécute schema.sql une fois. Importe parent avant enfant.
+-- Exemple fictif : INSERT INTO animal (id,nom) VALUES (1,'Chat');
+-- Si CSV : utilise l'assistant d'import de ton client dans les tables existantes
+-- (ne laisse pas l'assistant recréer des colonnes sans PK/FK).
+-- TODO : note ici les commandes/INSERT réels et fichiers CSV après transformation.
+-- TODO : vérifier les nombres de lignes, comparer à tes fichiers.
+-- Si erreur FK, vérifier que le parent a été importé et que les types correspondent.
+-- Correction : ../../02_Exemple_Corrige_Complet/03_Base_de_donnees/import.sql
+-- Suite : controle.sql

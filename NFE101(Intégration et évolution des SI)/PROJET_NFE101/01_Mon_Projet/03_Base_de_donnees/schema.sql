@@ -1,0 +1,11 @@
+-- Étape 3 : décrire la structure de tes tables, pas les triplets.
+-- Exemple fictif : CREATE TABLE animal(id INT PRIMARY KEY, nom VARCHAR(100));
+-- Exemple FK : CREATE TABLE soin(id INT PRIMARY KEY, animal_id INT NOT NULL,
+--   FOREIGN KEY(animal_id) REFERENCES animal(id));
+-- TODO : crée ta base dédiée dans ton client, puis tes tables parentes.
+-- TODO : choisis les types en regardant les CSV : un code avec 0 initial est une chaîne.
+-- TODO : complète les clés primaires et étrangères, NOT NULL selon tes données.
+-- TODO : affiche le schéma avec SHOW TABLES; puis SHOW CREATE TABLE nom_table;
+-- Résultat attendu : les références correspondent aux clés du parent.
+-- Correction : ../../02_Exemple_Corrige_Complet/03_Base_de_donnees/schema.sql
+-- Suite : import.sql

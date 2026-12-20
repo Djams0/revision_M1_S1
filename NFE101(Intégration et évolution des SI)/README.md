@@ -2,7 +2,7 @@
 
 **Objectif.** Réunir des données qui viennent de systèmes différents, garder le sens des informations et les faire circuler sans perdre les règles métier. Le projet applique une partie de cette démarche au Web sémantique. Le jour de l’écrit, tu dois aussi savoir traiter un schéma, une contrainte et un échange applicatif.
 
-Écrit de 2 h le 27 janvier, en complément du projet. Si tu as peu de temps avant le 22 décembre, commence par le [projet guidé](projet-guide/README.md). [Cours Moodle](https://par.moodle.lecnam.net/course/view.php?id=30530)
+Écrit de 2 h le 27 janvier, en complément du projet. Si tu as peu de temps avant le 22 décembre, commence par le [nouvel environnement de projet](PROJET_NFE101/README.md) — échéance confirmée : 22 décembre 2026 à 23 h 59. L'[ancien atelier](projet-guide/README.md) reste disponible. [Cours Moodle](https://par.moodle.lecnam.net/course/view.php?id=30530)
 
 ## Les notions dans l’ordre
 
