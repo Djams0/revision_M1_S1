@@ -1,21 +1,33 @@
-# 1. Choisir une vraie source ouverte
+# 1. Choisir et justifier MA source anime (provisoire)
+[Énoncé](https://par.moodle.lecnam.net/mod/resource/view.php?id=997100) · [TP RDB/RDF](https://par.moodle.lecnam.net/mod/resource/view.php?id=997033) · [Correction analogue](../../02_Exemple_Corrige_Complet/01_Choix_des_donnees/README.md) · [Comparatif et preuves](../../00_Consignes_et_sources/Choix_dataset_audit.md).
 
-Source du cours : [Moodle](https://par.moodle.lecnam.net/mod/resource/view.php?id=997033). [Correction analogue](../../02_Exemple_Corrige_Complet/01_Choix_des_donnees/README.md).
-**Travaille dans ce dossier.** Les exemples illustrent la méthode, pas la solution de ton projet.
+## 1. Objectif et condition de départ
+Monter une vraie base relationnelle à partir d'une source ouverte et être capable d'expliquer chaque choix. **Anime retenu provisoirement avec ton accord ; la conversion JSON → SQL doit être confirmée par l'enseignante.** Ni le sujet ni le forum précédemment étudié ne l'autorisent explicitement. Vérifie également la date de remise ; dernier constat 22/12/2026 23h59, session actuelle Moodle non relue. Pendant cette réserve, installe les outils et fais la bibliothèque ; pas de remise sans choix conforme.
 
+## 2. Source proposée
+[Manami anime-offline-database, release 2026-27](https://github.com/manami-project/anime-offline-database/releases/tag/2026-27) ; [licence ODbL/DbCL](https://github.com/manami-project/anime-offline-database/blob/2026-27/LICENSE), agrégation de métadonnées, pas de catalogue d'images à exploiter. Archive JSON de 62,3 Mo, inutile de garder tout le volume dans SQL. Des studios peuvent être absents, multiples ou orthographiés différemment. Les sources URI des anime donnent des identifiants de fournisseurs, pas de garantie d'un ID global par titre. Le studio n'a pas de PK native : tu dois justifier la clé choisie.
+Exemple fictif uniquement : « La Comète de papier » a été fabriqué par deux studios fictifs, « Nuage d'encre » et « Lune Bleue ». Si tu les mets dans une seule cellule séparée par virgule, tu ne peux pas mettre de FK fiable ; une table d'association représente les liens.
+```mermaid
+erDiagram
+  LIVRE ||--o{ LIVRE_THEME : porte
+  THEME ||--o{ LIVRE_THEME : reference
+```
+L'exemple livre/thème est indépendant. À toi de décider les classes et clés du domaine anime. Le périmètre minimal peut être un petit nombre (p. ex. 15–30) d'anime réels avec au moins un studio renseigné et des relations variées. C'est une suggestion pédagogique, non un minimum officiel.
 
-**Choix recommandé : Code officiel géographique (COG) 2026 de l'Insee.** Ce n'est pas une solution : tu choisiras ton périmètre, tes relations et ton vocabulaire. Il comporte plusieurs fichiers clairement reliables, pas de données personnelles, import simple, codes stables. La référence date du 1/01/2026. Licence Ouverte / Open Licence indiquée sur [data.gouv.fr](https://www.data.gouv.fr/datasets/code-officiel-geographique-1). [Documentation des champs Insee](https://www.insee.fr/fr/information/8740222) · [ZIP CSV officiel](https://www.insee.fr/fr/statistiques/fichier/8740222/cog_ensemble_2026_csv.zip). Archive effectivement téléchargée et inspectée le 20/12 : 1 961 824 octets ; trois fichiers utiles font 3 573 256 octets (avant sous-ensemble).
-- `v_region_2026.csv`, 1 245 octets, REG et LIBELLE.
-- `v_departement_2026.csv`, 6 076 octets, DEP, REG, LIBELLE.
-- `v_commune_2026.csv`, 3 565 935 octets, TYPECOM, COM, REG, DEP, LIBELLE.
-**Difficulté : faible à modérée.** Les codes sont du texte (zéros initiaux, 2A/2B), ne pas convertir en entiers. TYPECOM permet de distinguer commune/arrondissement/associée/déléguée ; choisis uniquement les communes ordinaires si cela correspond à ton périmètre. Prends quelques départements ou une région réelle pour rester dans les annexes. Une FK ne doit pas référencer une ligne que tu as filtrée. Le cours ne fixe pas de nombre de lignes ; l'extrait doit être expliqué et conserver les relations.
-Questions possibles à définir toi-même : lister des objets, relier deux niveaux administratifs, sélectionner selon une condition existante (code, libellé ou périmètre). Ne déduis pas de population si elle n'est pas fournie.
-**TODO dans ce fichier :** note ta problématique, pourquoi ce choix, périmètre exact, les colonnes utiles et trois questions en français. Compare les clés dans les fichiers avant de choisir.
+## 3. TODO personnel (ne pas copier dans le rapport)
+- Confirmation de l'enseignante / lien de la réponse : TODO
+- Source, version, licence, date de récupération : TODO
+- Domaine et périmètre : TODO
+- Quel identifiant stable vais-je préférer, comment tester unicité et absence ? TODO
+- Quelles colonnes sont essentielles / inutiles ? TODO
+- Trois questions en français (liste, traversée d'une relation, condition) : TODO
+- Quel risque si un même anime possède deux studios ? TODO
 
+## 4. Contrôle
+- [ ] Je sais distinguer open data, dépôt public et licence.
+- [ ] J'ai confirmé que je peux construire la base SQL depuis JSON ou choisi une source conforme.
+- [ ] Je comprends qu'un titre n'est pas forcément un identifiant.
+- [ ] Je peux expliquer pourquoi une relation plusieurs-à-plusieurs peut exiger une table d'association.
+- [ ] Je n'ai pas choisi de données confidentielles ou images protégées.
 
-## Point de contrôle
-- [ ] Source et licence notées.
-- [ ] Périmètre utile et réel choisi.
-- [ ] Au moins une relation explicite identifiée.
-
-**Suite :** [étape suivante](../02_Datasets/README.md).
+**Suite :** [téléchargement et inspection](../02_Datasets/README.md). [Repli COG](../../04_Alternatives/COG_2026/README.md), réserve CSV identique.

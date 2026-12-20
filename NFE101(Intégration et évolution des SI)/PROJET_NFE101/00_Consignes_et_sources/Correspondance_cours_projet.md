@@ -12,3 +12,17 @@
 | [ERP / TD](https://par.moodle.lecnam.net/course/section.php?id=446868), [API](https://par.moodle.lecnam.net/course/section.php?id=446869), [Open Data](https://par.moodle.lecnam.net/course/section.php?id=446871), [Cloud](https://par.moodle.lecnam.net/course/section.php?id=446873), [Messaging](https://par.moodle.lecnam.net/course/section.php?id=446874), [Patterns](https://par.moodle.lecnam.net/course/section.php?id=446877) | vision générale intégration, choix source et provenance ; pas d'ERP, API, Kafka ou cloud à monter pour ce devoir | contexte / écrit |
 
 Lis en priorité la fiche, le TP RDB/RDF, puis refais une partie des TP1, 3 et 4. L'objectif n'est pas de regarder toutes les vidéos avant de commencer.
+
+## Matrice de conformité corrective (source analysée antérieurement sauf PDF relu)
+Légende : O = obligation de l'énoncé relu ; M = méthode du TP ou contenu du cours constaté lors de la première mission ; P = recommandation pédagogique ; T = choix technique ; N = non confirmé. Pas de nouvel accès Moodle réussi ; les corrections SharePoint restent non lues.
+| Étape | Catégorie / référence | Écart initial | Correctif et limites |
+|---|---|---|---|
+| Choix données | O : [PDF](https://par.moodle.lecnam.net/mod/resource/view.php?id=997100) ; N : reconstruction JSON/CSV | COG choisi par défaut sans confirmation | anime provisoire validé par Djamil, choix académique à confirmer ; licences et sources inspectées |
+| SQL + import | M : [TP](https://par.moodle.lecnam.net/mod/resource/view.php?id=997033) MySQL/XAMPP, FK ; O : base réelle | import CSV peu détaillé | procédures GUI/CLI, micro-transformations indépendantes, FK et orphelins |
+| RDF/RDFS | M : [TP1](https://par.moodle.lecnam.net/mod/resource/view.php?id=997018), [TP2](https://par.moodle.lecnam.net/mod/resource/view.php?id=997020) | analogies générales | triplets, IRI/littéral, graphiques et questions |
+| OWL | O : Protégé Desktop + OWL ; M : [TP3](https://par.moodle.lecnam.net/mod/resource/view.php?id=997023) | classes/propriétés trop générales | menus, domain/range, TBox et ABox ; pas d'instances SQL manuelles ni axiomes complexes |
+| JDBC | O : configuration Ontop ; T : MySQL 8.4 / Ontop 5.5.0 | versions / clics trop succincts | pilote, service, test et erreurs ; GUI Windows non exécutée |
+| OBDA | O : mappings ; M : [TP RDB/RDF](https://par.moodle.lecnam.net/mod/resource/view.php?id=997033) | IRI et FK insuffisamment développées | cible/source, liaison N-N, cohérence des IRI, test SELECT source |
+| Reasoner + SPARQL | O : Ontop, 3 catégories ; M : [TP4](https://par.moodle.lecnam.net/mod/resource/view.php?id=997028) | manipulations peu développées | Query Manager, Start Reasoner, SELECT, join implicite, filtre + rapprochement SQL ; 4e inférence optionnelle |
+| Remise | O : 1 PDF personnel, 5+3 max, captures écran complet, SQL/Turtle annexes et mention IA ; N : date actuelle faute de reconnecter | risques de preuves / rapport généré | plan questions, aucune preuve inventée, captures à réaliser ; échéance initiale à revérifier |
+| Multi-source, R2RML, matérialisation, UPDATE | M/P : notions du cours ; non imposées | risque de surcharge | approfondissements facultatifs, ne pas commencer par là |

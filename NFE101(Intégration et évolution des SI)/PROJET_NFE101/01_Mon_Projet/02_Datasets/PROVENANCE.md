@@ -1,11 +1,15 @@
-# Provenance à compléter
-Producteur Insee, COG 2026, [catalogue](https://www.data.gouv.fr/datasets/code-officiel-geographique-1), [ZIP d'origine](https://www.insee.fr/fr/statistiques/fichier/8740222/cog_ensemble_2026_csv.zip), Licence Ouverte.
-- Date de ma récupération : TODO
-- Hash SHA256 de mon zip : TODO
-- Périmètre retenu / raison : TODO
-- Colonnes gardées / supprimées : TODO
-- Nombre de lignes avant/après, clés et rejets : TODO
-- Règles de transformation : TODO
-- Fichiers transformed : TODO
-- Attribution à reproduire dans mon rapport : producteur, millésime, source et modification éventuelle.
-**Correction d'une méthode de traçabilité :** [exemple](../../02_Exemple_Corrige_Complet/02_Datasets/README.md).
+# Ma provenance — à compléter personnellement
+Source proposée : Manami [release 2026-27](https://github.com/manami-project/anime-offline-database/releases/tag/2026-27), [asset](https://github.com/manami-project/anime-offline-database/releases/download/2026-27/anime-offline-database-minified.json), [licence ODbL 1.0 + DbCL 1.0](https://github.com/manami-project/anime-offline-database/blob/2026-27/LICENSE).
+- Confirmation de l'enseignante quant à la reconstruction SQL : TODO
+- Date réelle de récupération ; lastUpdate figurant dans le JSON : TODO
+- SHA256 que j'ai calculé : TODO
+- Producteurs/agrégateur et version : TODO
+- Critère d'échantillonnage et pourquoi : TODO
+- Identifiants fournisseurs retenus, valeurs manquantes/ambiguës et règle : TODO
+- Noms de studios originaux, correspondance d'ID locaux si créée : TODO
+- Colonnes gardées, supprimées, types et transformations : TODO
+- Nombre de lignes avant/après par table, exclusions et doublons : TODO
+- CSV créés et correspondance source : TODO
+- Attribution, modifications et obligations de licence à respecter : TODO
+- Confidentialité : pas d'images, secrets ou données personnelles.
+[Exemple indépendant de documentation d'une vraie source](../../02_Exemple_Corrige_Complet/02_Datasets/Source_ouverte.md).

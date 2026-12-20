@@ -10,8 +10,6 @@
 # Données téléchargées et sorties personnelles
 01_Mon_Projet/02_Datasets/originals/*
 !01_Mon_Projet/02_Datasets/originals/README.md
-!01_Mon_Projet/02_Datasets/originals/v_region_2026.csv
-!01_Mon_Projet/02_Datasets/originals/v_departement_2026.csv
 01_Mon_Projet/02_Datasets/transformed/*
 !01_Mon_Projet/02_Datasets/transformed/README.md
 01_Mon_Projet/09_Captures_ecran/*
@@ -22,3 +20,5 @@
 *.log
 __pycache__/
 *.pdf
+04_Alternatives/COG_2026/cog_originals/
+04_Alternatives/COG_2026/*.zip
