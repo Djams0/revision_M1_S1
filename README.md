@@ -4,14 +4,14 @@ Objectif de janvier 2027 : savoir refaire les exercices qui reviennent, explique
 
 ## Par où commencer
 
-1. **Aujourd’hui :** ouvre le [mini-projet NFE101](NFE101/projet-guide/README.md). Fais fonctionner l’exemple avec deux tables, puis choisis les données ouvertes de ton projet.
+1. **Aujourd’hui :** ouvre le [mini-projet NFE101](NFE101%28Int%C3%A9gration%20et%20%C3%A9volution%20des%20SI%29/PROJET_NFE101/README.md). Travaille dans le dossier personnel, et fais l'exemple indépendant pour comprendre.
 2. **Ensuite :** fais le premier exercice du [guide NFE103](NFE103/README.md). C’est le premier examen.
 3. **À chaque séance de 50 min :** 10 min pour revoir une notion, 25 min pour résoudre sur papier, 10 min pour corriger, 5 min pour écrire l’erreur à éviter. Le lendemain, reprends la question qui t’a bloqué. Deux jours plus tard, tente la variante sans ouvrir la correction.
 
 | Épreuve | Quand | Guide | Première compétence à tester |
 |---|---|---|---|
 | NFE103 · Méthodologies avancées d’informatisation | Mar. 19 janvier, 18 h–21 h | [UML et étude de cas](NFE103/README.md) | Dessiner un diagramme de classes avec ses multiplicités. |
-| NFE101 · Intégration et évolution des SI | Mer. 27 janvier, 18 h–20 h | [Écrit](NFE101/README.md) · [Projet guidé](NFE101/projet-guide/README.md) | Justifier une fusion de schémas et lire une requête SPARQL. |
+| NFE101 · Intégration et évolution des SI | Mer. 27 janvier, 18 h–20 h | [Écrit](NFE101%28Int%C3%A9gration%20et%20%C3%A9volution%20des%20SI%29/README.md) · [Projet guidé](NFE101%28Int%C3%A9gration%20et%20%C3%A9volution%20des%20SI%29/PROJET_NFE101/README.md) | Justifier une fusion de schémas et lire une requête SPARQL. |
 | NFP106 · Intelligence artificielle | Ven. 29 janvier, 18 h–21 h | [Algorithmes à dérouler](NFP106/README.md) | Tracer largeur, profondeur et A* sur un graphe. |
 | NFP101 · Programmation orientée objet | Sam. 30 janvier, 9 h–11 h | [POO et annale](NFP101/README.md) | Écrire une interface et appeler ses méthodes sur plusieurs types d’objets. |
 

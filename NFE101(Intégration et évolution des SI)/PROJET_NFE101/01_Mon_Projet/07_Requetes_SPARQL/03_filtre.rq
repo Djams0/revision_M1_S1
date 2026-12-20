@@ -1,0 +1,15 @@
+# Exercice : filtrer une propriété typée réellement présente dans la source.
+# Exemple fictif numérique : FILTER (?valeur >= 10)
+# Exemple chaîne : FILTER (STRSTARTS(STR(?valeur), "A"))
+# TODO : écrire ta condition, choisir la propriété et contrôler le type.
+# Correction : ../../02_Exemple_Corrige_Complet/07_Requetes_SPARQL/03_filtre.rq
+PREFIX ex: <https://example.org/a-remplacer#>
+SELECT ?objet ?valeur WHERE {
+  ?objet a ex:TODO_Class ; ex:TODO_propriete ?valeur .
+  FILTER (STR(?valeur) = "TODO")
+}
+# Attendu : comparer à WHERE SQL, vérifier au moins un cas exclu.
+# Suite : ../08_Tests_et_validation/README.md
+
+# Choisis une condition ayant des cas inclus et exclus. Vérifie le datatype.
+# Question : pourquoi FILTER sur "10" (texte) et sur 10 (nombre) ne sont pas équivalents ?

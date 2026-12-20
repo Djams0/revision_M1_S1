@@ -1,8 +1,8 @@
 # Mini-projet NFE101 · De SQL à SPARQL avec Protégé et Ontop
 
-**Commence ici.** Fais répondre Ontop sur une petite base d’entraînement. Quand tu sais expliquer le résultat, reconstruis la démarche sur tes propres données ouvertes et rédige ton rapport à partir de tes essais.
+**Atelier complémentaire conservé.** Pour réaliser le projet, commence dans le [nouvel environnement guidé](../PROJET_NFE101/README.md). Fais cet ancien atelier uniquement si tu souhaites une autre révision autonome.
 
-**Échéance annoncée : mardi 22 décembre 2026 à 23 h 59.** Termine le PDF le 21 si possible. Lors du contrôle du 9 décembre, une date en 2027 figurait dans les activités et le bouton de dépôt était absent. Vérifie le statut actuel de l’activité. Si le décalage persiste, demande à l’enseignante le canal de remise avant l’échéance annoncée. [Fiche du projet](https://par.moodle.lecnam.net/mod/resource/view.php?id=997100) · [Annonce](https://par.moodle.lecnam.net/mod/forum/discuss.php?d=84676) · [Dépôt](https://par.moodle.lecnam.net/mod/assign/view.php?id=997101)
+**Échéance confirmée sur Moodle le 20 décembre 2026 : mardi 22 décembre 2026 à 23 h 59.** La date 2027 a été corrigée le 14 décembre (voir [forum](https://par.moodle.lecnam.net/mod/forum/discuss.php?d=85022)). [Nouveau dossier de travail guidé](../PROJET_NFE101/README.md) : à privilégier ; cet atelier reste une révision complémentaire. [Fiche du projet](https://par.moodle.lecnam.net/mod/resource/view.php?id=997100) · [Dépôt](https://par.moodle.lecnam.net/mod/assign/view.php?id=997101)
 
 ## 1. Comprendre le montage (15 min)
 

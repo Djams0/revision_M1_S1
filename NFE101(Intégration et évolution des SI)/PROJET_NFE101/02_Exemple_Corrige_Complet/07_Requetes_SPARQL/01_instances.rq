@@ -1,0 +1,7 @@
+# Demande : quels livres figurent dans le catalogue ?
+PREFIX ex: <https://example.org/biblio#>
+SELECT ?livre ?titre WHERE {
+  # a = rdf:type ; ?livre est l'IRI d'un individu
+  ?livre a ex:Livre ; ex:titre ?titre .
+}
+ORDER BY ?livre
