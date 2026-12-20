@@ -1,2 +1,0 @@
-# Preuves
-Aucune capture d'écran Protégé n'est fournie : le test du moteur en CLI ne reproduit pas l'interface Windows. Fais tes propres captures lorsque tu exécutes cet exercice : classes, paramètres JDBC sans mot de passe, mapping livre, requête avec genre/éditeur, filtre. Les sorties techniques réelles sont dans [validation](../08_Tests_et_validation/README.md). Ne jamais utiliser ces sorties pour la remise de ton propre projet.

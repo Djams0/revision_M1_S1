@@ -1,0 +1,5 @@
+# Dossier volontairement vide. Git exige au moins un fichier pour le conserver.
+# Ne jamais publier les identifiants JDBC ni le gros JSON d'origine.
+*.properties
+*.json
+*.zip

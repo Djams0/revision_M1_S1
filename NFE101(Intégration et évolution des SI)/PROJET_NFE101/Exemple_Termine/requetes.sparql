@@ -1,0 +1,23 @@
+# Q1 — Quels départements sont dans la base ? Copier chaque bloc séparément.
+PREFIX ex: <https://example.org/cog#>
+SELECT ?departement ?nom WHERE {
+  ?departement a ex:Departement ; ex:nomDepartement ?nom .
+}
+ORDER BY ?departement
+
+# Q2 — À quelle région appartient chaque département ?
+PREFIX ex: <https://example.org/cog#>
+SELECT ?departement ?nom ?region WHERE {
+  ?departement a ex:Departement ; ex:nomDepartement ?nom ; ex:appartientA ?r .
+  ?r a ex:Region ; ex:nomRegion ?region .
+}
+ORDER BY ?departement
+
+# Q3 — Quels départements appartiennent à la Bretagne ?
+PREFIX ex: <https://example.org/cog#>
+SELECT ?departement ?nom WHERE {
+  ?departement a ex:Departement ; ex:nomDepartement ?nom ; ex:appartientA ?r .
+  ?r ex:nomRegion ?region .
+  FILTER (?region = "Bretagne")
+}
+ORDER BY ?departement

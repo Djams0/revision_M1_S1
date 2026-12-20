@@ -1,9 +1,0 @@
-# Copie locale vers ontop.properties (ignorée par Git) uniquement si nécessaire.
-# TODO : changer NOM_BASE et le compte ; ne jamais stocker de vrai secret ici.
-jdbc.url=jdbc:mysql://localhost:3306/NOM_BASE?serverTimezone=UTC
-jdbc.driver=com.mysql.cj.jdbc.Driver
-jdbc.user=UTILISATEUR_LOCAL
-jdbc.password=
-# L'onglet Connection parameters est la méthode principale.
-# Correction : ../../02_Exemple_Corrige_Complet/05_Configuration_Ontop/ontop.properties.example
-# Suite : ../06_Mappings/README.md

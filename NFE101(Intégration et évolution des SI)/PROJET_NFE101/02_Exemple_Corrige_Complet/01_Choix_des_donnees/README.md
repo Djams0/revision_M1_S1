@@ -1,2 +1,0 @@
-# Sujet d'entraînement : bibliothèque
-Question : quels livres composent le catalogue, quels genres et éditeurs les caractérisent, quels livres dépassent 250 pages ? Trois tables, deux relations, huit lignes utiles. Jeu original fictif créé pour s'exercer, non source ouverte réelle au sens du devoir. Ne pas l'utiliser comme source de remise. Les données sont dans [l'étape suivante](../02_Datasets/README.md).

@@ -1,9 +1,0 @@
-# Demande : quel genre et quel éditeur sont associés à chaque livre ?
-PREFIX ex: <https://example.org/biblio#>
-SELECT ?livre ?titre ?genre ?editeur WHERE {
-  ?livre a ex:Livre ; ex:titre ?titre ; ex:aGenre ?g ; ex:publiePar ?e .
-  # ?g et ?e sont les mêmes IRI que dans les triplets précédents.
-  ?g ex:nomGenre ?genre .
-  ?e ex:nomEditeur ?editeur .
-}
-ORDER BY ?livre
