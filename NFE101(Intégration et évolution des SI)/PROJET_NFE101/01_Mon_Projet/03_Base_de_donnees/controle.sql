@@ -8,3 +8,9 @@
 -- Attendus : aucun doublon de PK, aucune ligne orpheline, jointure cohérente.
 -- Correction : ../../02_Exemple_Corrige_Complet/03_Base_de_donnees/controle.sql
 -- Suite : ../04_Ontologie/README.md
+
+-- Contrôle supplémentaire si association N-N (exemple fictif, à adapter) :
+-- SELECT livre_id,theme_id,COUNT(*) FROM lien_livre_theme
+-- GROUP BY livre_id,theme_id HAVING COUNT(*) > 1;
+-- TODO : tester chacune des FK, et choisir une ligne où une entité a plusieurs liens.
+-- Question : le nombre de lignes d'une jointure N-N peut-il dépasser le nombre d'anime ? Pourquoi ?

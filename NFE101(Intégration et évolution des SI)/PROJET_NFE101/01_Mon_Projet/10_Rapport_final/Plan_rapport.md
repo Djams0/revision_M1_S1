@@ -10,3 +10,5 @@
 
 Questions d'oral : pourquoi ces classes ? D'où sort ce résultat ? Quelle FK est utilisée ? Où est la donnée ? Qu'est-ce qui change quand la base change ? Quel usage a eu l'IA exactement ?
 [Correction pédagogique distincte](../../02_Exemple_Corrige_Complet/10_Rapport_final/README.md).
+
+Pour une source JSON, indique ta confirmation de conformité et décris la normalisation sans prétendre que le JSON constitue déjà une base SQL. Donne le millésime et les règles de sélection, identifiant d'origine et traitement des studios multiples. **Rédige personnellement** : ce sont des questions, pas un texte prêt à remettre. Ne recopie pas un résultat issu du corrigé. Si la conversion n'est pas acceptée, choisir une autre source conforme avant de produire le PDF.

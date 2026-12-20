@@ -1,8 +1,8 @@
 # NFE101 — atelier guidé : intégration sémantique
-**Remise : mardi 22 décembre 2026 à 23 h 59 (heure de Paris).** [Remise Moodle](https://par.moodle.lecnam.net/mod/assign/view.php?id=997101) · [Consignes vérifiées](00_Consignes_et_sources/Consignes_officielles.md).
+**Dernière échéance vérifiée sur Moodle (mission initiale, 20/12) : mardi 22 décembre 2026 à 23 h 59, heure de Paris.** La reconnexion corrective a échoué ; vérifier avant remise. [Remise Moodle](https://par.moodle.lecnam.net/mod/assign/view.php?id=997101) · [Consignes vérifiées](00_Consignes_et_sources/Consignes_officielles.md).
 
 ## Démarrer maintenant
-1. Ouvre ce dossier dans VS Code, puis [01_Mon_Projet/README.md](01_Mon_Projet/README.md).
+1. Lis le [choix et sa réserve académique](00_Consignes_et_sources/Choix_dataset_audit.md). Thème anime préparé avec ton accord, conversion JSON→SQL à confirmer. Ouvre ce dossier dans VS Code, puis [01_Mon_Projet/README.md](01_Mon_Projet/README.md).
 2. En cas de doute sur une notion ou un résultat, ouvre l'étape correspondante dans [l'exemple corrigé](02_Exemple_Corrige_Complet/README.md). Ne copie pas ses données ni ses réponses dans ta remise.
 3. Coche [la checklist](CHECKLIST.md) au fil du travail. Garde tes captures authentiques.
 4. Rédige personnellement ton PDF. L'IA est autorisée seulement pour compréhension et correction d'erreurs ; explique tout ce que tu rends, indique son usage au début. Les modèles sont des supports d'apprentissage, pas du contenu à remettre.
@@ -10,7 +10,7 @@
 ## Trajet d'une donnée
 ```mermaid
 flowchart LR
-  CSV[CSV ouvert] --> SQL[(Tables SQL)]
+  CSV[JSON ouvert → CSV personnels] --> SQL[(Tables SQL)]
   SQL --> JDBC[Connexion JDBC]
   OWL[Ontologie OWL] --> Ontop
   JDBC --> Ontop

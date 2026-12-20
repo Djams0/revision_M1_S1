@@ -20,3 +20,21 @@ Une ontologie est le vocabulaire du domaine, indépendant du nom des tables. RDF
 - [ ] Diagramme / capture personnelle.
 
 **Suite :** [étape suivante](../05_Configuration_Ontop/README.md).
+
+## Mini-leçon anime fictif — ne pas copier comme modèle final
+Une classe représente un ensemble : « FilmImaginaire » ; un individu est une ressource précise, par exemple `<https://example.org/demo/film/42>`. Le titre « La lune de verre » est un littéral (pas une IRI). Une propriété de données donne un titre ou un nombre ; une propriété objet relie un film à un atelier fictif. La classe n'est pas la table : une table de liaison n'implique pas obligatoirement une classe OWL ; si le lien n'a aucun attribut propre, une propriété objet suffit souvent. Une FK n'est pas le fait RDF ; **le mapping** traduit sa valeur en IRI du parent.
+```mermaid
+flowchart LR
+ I["film/42 (individu)"] -->|rdf:type| C["FilmImaginaire (classe)"]
+ I -->|titre| V["La lune de verre (littéral)"]
+ I -->|fabriquePar| S["atelier/7 (individu)"]
+ S -->|rdf:type| A["Atelier (classe)"]
+```
+- RDF : sujet, prédicat, objet. IRI identifie une ressource ; les littéraux n'identifient pas un objet. RDFS déclare classe, domaine, portée et sous-classe ; si FilmImaginaire sous-classe de Oeuvre, son instance est aussi une Oeuvre. OWL ajoute des axiomes ; le projet ne nécessite ni restrictions complexes ni toutes les fonctions OWL2.
+- Préparation : ouvre d'abord [correspondance.md](correspondance.md). Écris classes, attributs, relation et le sens des valeurs. Envisage une propriété objet directe pour un lien studio si association sans attribut. Ne génère pas toutes les instances à la main.
+- Dans Protégé : File → New ontology, saisis ton IRI de vocabulaire (sans espaces, ne choisis pas un exemple définitif). Si l'onglet n'est pas visible : Window → Tabs → Entities. Dans Entities → Classes, sélectionner owl:Thing puis bouton Add subclass (icône + dans hiérarchie) ; écrire nom local choisi, Enter. Répéter pour ton deuxième concept. Sélectionner la classe : vérifier IRI en haut, hiérarchie affichée.
+- Dans Entities → Object properties : sélectionner owl:topObjectProperty, Add subproperty ; dans description, ajouter Domains et Ranges via + et choisir les classes. Ne pas renseigner range avec xsd:string. Dans Data properties : topDataProperty, + ; domaine classe, range type XSD approprié (string/integer). **Domaine et portée sont des axiomes d'inférence, pas des contraintes SQL.**
+- File → Save as → Turtle ; choisir dossier 04_Ontologie et fichier ontologie.ttl. Ferme et rouvre le fichier pour vérifier le préfixe et les entités ; ne crée pas un nouveau projet par accident. Dans Active Ontology, relève l'IRI.
+- Ce sont des instructions et schémas, pas des captures GUI. Les captures officielles à comparer sont dans [TP OWL](https://par.moodle.lecnam.net/mod/resource/view.php?id=997023) et [TP RDB/RDF](https://par.moodle.lecnam.net/mod/resource/view.php?id=997033). Ne pas copier une capture de cours dans ton PDF.
+**Questions** : une IRI est-elle forcément une page accessible ? Quelle différence entre une instance et une classe ? Pourquoi deux lignes d'association peuvent devenir deux triplets avec le même sujet ? 
+**Suite :** [connexion](../05_Configuration_Ontop/README.md).

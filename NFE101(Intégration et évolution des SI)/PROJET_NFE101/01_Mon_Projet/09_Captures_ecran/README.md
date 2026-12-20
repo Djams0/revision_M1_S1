@@ -19,3 +19,5 @@ Garde date et objectif dans le journal. Ne réutilise aucune capture d'autrui. L
 - [ ] Les trois résultats sont montrés.
 
 **Suite :** [étape suivante](../10_Rapport_final/README.md).
+
+**Question de vérification :** une capture de l'onglet SQL suffit-elle pour les mappings et résultats SPARQL demandés dans Protégé ? Non : retrouver les captures exigées dans l'énoncé et montrer tes propres écrans. Ne fabrique aucune preuve, même pédagogique.

@@ -18,3 +18,12 @@ Conserve les captures avec requête et résultats et indique les lignes de véri
 - [ ] Comparaison SQL pour chaque.
 
 **Suite :** [étape suivante](../08_Tests_et_validation/README.md).
+
+## Manipulation et lecture du résultat
+Dans Protégé : Reasoner → Ontop ; Reasoner → Start reasoner (pas HermiT). Window → Tabs → Ontop SPARQL. Query Manager → ajouter une requête et la nommer, sélectionner ; coller le contenu personnel d'un fichier .rq (les commentaires # sont acceptés), cliquer Run. [Documentation Ontop](https://ontop-vkg.org/tutorial/basic/university-1.html) indique qu'un clic droit dans l'éditeur de requête permet de voir le SQL généré selon version.
+- Une variable commence par ? ; le même nom dans deux motifs impose la même ressource. Un SELECT avec ?film ne donne pas une colonne SQL directement ; il traverse les triplets virtuels.
+- Exercice fictif bibliothèque : `?livre ex:aTheme ?theme . ?theme ex:nom ?nom .` : ?theme est commun. Un SQL JOIN utilise les FK et ON ; SPARQL utilise les IRI identiques.
+- Test par étapes : d'abord liste une classe ; ensuite une propriété ; puis relie deux motifs. Pour un filtre numérique, assure-toi que la donnée est typée xsd:integer (pas une chaîne). Pour filtrer un texte, utiliser des guillemets. N'invente pas de score ou d'information absente.
+- Chaque fois : note la question, écris une prédiction (combien/quel cas), exécute SQL de comparaison, compare ensembles de résultats (ordre libre sans ORDER BY, DISTINCT si voulu). Conserve uniquement une preuve réelle dans ton journal. Si résultat vide, enlève un motif/filtre à la fois pour localiser ; vérifie le Reasoner, IRI et datatype.
+**Question** : pour une requête de relation N-N, pourquoi le résultat peut-il avoir plusieurs lignes pour un anime ? Pourquoi un filtre sur string n'est-il pas un filtre numérique ?
+**Suite :** [contrôles](../08_Tests_et_validation/README.md).

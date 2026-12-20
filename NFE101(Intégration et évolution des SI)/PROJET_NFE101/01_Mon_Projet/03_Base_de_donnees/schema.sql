@@ -1,11 +1,21 @@
--- Étape 3 : décrire la structure de tes tables, pas les triplets.
--- Exemple fictif : CREATE TABLE animal(id INT PRIMARY KEY, nom VARCHAR(100));
--- Exemple FK : CREATE TABLE soin(id INT PRIMARY KEY, animal_id INT NOT NULL,
---   FOREIGN KEY(animal_id) REFERENCES animal(id));
--- TODO : crée ta base dédiée dans ton client, puis tes tables parentes.
--- TODO : choisis les types en regardant les CSV : un code avec 0 initial est une chaîne.
--- TODO : complète les clés primaires et étrangères, NOT NULL selon tes données.
--- TODO : affiche le schéma avec SHOW TABLES; puis SHOW CREATE TABLE nom_table;
--- Résultat attendu : les références correspondent aux clés du parent.
+-- Objectif : créer ton propre schéma SQL, sans transformer le devoir en corrigé.
+-- Pré-requis : tes CSV validés ; ouvre schema.md.
+-- Exemple INDEPENDANT (bibliothèque) à lire :
+-- CREATE TABLE theme(id VARCHAR(15) PRIMARY KEY, nom VARCHAR(100) NOT NULL);
+-- CREATE TABLE livre(id VARCHAR(15) PRIMARY KEY, titre VARCHAR(100) NOT NULL);
+-- CREATE TABLE lien_livre_theme(livre_id VARCHAR(15),theme_id VARCHAR(15),
+--   PRIMARY KEY(livre_id,theme_id),
+--   FOREIGN KEY(livre_id) REFERENCES livre(id),
+--   FOREIGN KEY(theme_id) REFERENCES theme(id));
+-- Explication : les deux parents existent avant les liens. La paire évite le doublon.
+-- TODO : crée et sélectionne ta base personnelle (CREATE DATABASE puis USE).
+-- TODO : écris tes parents (colonnes, types, PK, NOT NULL justifiés).
+-- TODO : écris tes liens et FOREIGN KEY vers les vraies PK.
+-- TODO : choisis charset utf8mb4 ; les FK textuelles ont même type/collation que les PK.
+-- Exécute dans le client SQL ; SHOW TABLES; SHOW CREATE TABLE NOM_TABLE;
+-- Attendu : les tables existent, ON UPDATE/DELETE et contraintes sont explicables.
+-- Erreur "Cannot add foreign key" : vérifier type, table parent, ordre et faute de nom.
+-- Question : qu'empêche une PK composite dans une association ?
 -- Correction : ../../02_Exemple_Corrige_Complet/03_Base_de_donnees/schema.sql
+-- Exemple N-N : ../../02_Exemple_Corrige_Complet/02_Datasets/JSON_vers_CSV/README.md
 -- Suite : import.sql

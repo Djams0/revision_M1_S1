@@ -7,5 +7,8 @@ Pour chaque règle : écris Mapping ID, SELECT, target, type XSD, une ligne SQL 
 | TODO | TODO | TODO | TODO |
 | TODO | TODO | TODO | TODO |
 
-Astuce : pour une donnée numérique, utiliser datatype xsd:integer ou xsd:decimal si SQL réellement numérique. Pour un code géographique, garder xsd:string.
+Astuce : pour une donnée numérique, utiliser datatype xsd:integer ou xsd:decimal si SQL réellement numérique. Un identifiant source qui n’est pas un nombre calculable reste du texte ; ne pas confondre littéral et modèle d’IRI.
 [Correction OBDA](../../02_Exemple_Corrige_Complet/06_Mappings/mappings.obda) · [suite](../07_Requetes_SPARQL/README.md).
+
+## TODO relation plusieurs-à-plusieurs
+Écris le SELECT des deux FK ; relève l'IRI exacte de chaque parent pour une ligne réelle, puis le triplet objet que tu obtiendras. Compare au fichier [correction bibliothèque](../../02_Exemple_Corrige_Complet/06_Mappings/mappings.obda). [Exercice de liaison JSON](../../02_Exemple_Corrige_Complet/02_Datasets/JSON_vers_CSV/README.md).

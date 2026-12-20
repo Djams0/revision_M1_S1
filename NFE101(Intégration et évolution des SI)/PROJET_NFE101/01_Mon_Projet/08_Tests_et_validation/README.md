@@ -13,3 +13,13 @@ Ouvre [journal.md](journal.md) : remplis les preuves réellement obtenues, y com
 - [ ] J'ai expliqué au moins une erreur ou difficulté réelle.
 
 **Suite :** [étape suivante](../09_Captures_ecran/README.md).
+
+## Tableau de rapprochement à remplir
+| Requête | Hypothèse avant test | SQL de comparaison | Résultat observé | Écart / résolution |
+|---|---|---|---|---|
+| Instances | TODO | TODO | TODO | TODO |
+| Jointure | TODO | TODO | TODO | TODO |
+| Filtre | TODO | TODO | TODO | TODO |
+Procède indépendamment : SQL compte, SPARQL compte, quelques identifiants exacts, cohérence des valeurs et liens multiples. Sans ORDER BY, compare des ensembles. 
+**Question :** une jointure à zéro résultat indique-t-elle toujours une absence de données ? Identifie deux causes possibles. 
+**Suite :** [captures](../09_Captures_ecran/README.md).

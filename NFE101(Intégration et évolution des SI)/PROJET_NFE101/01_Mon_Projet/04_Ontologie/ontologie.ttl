@@ -14,3 +14,9 @@
 # Vérifier la réouverture et le sens des relations. Ne pas créer les instances SQL ici.
 # Correction : ../../02_Exemple_Corrige_Complet/04_Ontologie/ontologie.ttl
 # Suite : ../05_Configuration_Ontop/README.md
+
+# Analogie (indépendante) : un film fictif peut être un individu d'une classe.
+# Une relation fabriquePar a un objet IRI ; le titre a un objet littéral.
+# Ne confonds pas classe et instance, ni TBox et lignes SQL.
+# Vérification : préfixes visibles, classes et range corrects, sauvegarde Turtle personnelle.
+# Question : quel triplet résulte d'une propriété objet? Réponds dans correspondance.md.

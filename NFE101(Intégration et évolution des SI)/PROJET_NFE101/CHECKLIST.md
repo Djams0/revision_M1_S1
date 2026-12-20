@@ -2,7 +2,8 @@
 - [ ] J'ai lu l'énoncé et vérifié la date.
 - [ ] J'ai installé Protégé Desktop + Ontop et un SGBD, connexion testée.
 - [ ] J'ai choisi une source ouverte, noté sa licence et son URL.
-- [ ] J'ai inspecté les CSV, relevé les identifiants, créé les tables et au moins une FK réelle.
+- [ ] J'ai confirmé l'acceptation d'une source JSON/CSV reconstruite, ou choisi une source SQL déjà constituée.
+- [ ] J'ai inspecté le JSON et mes CSV personnels, relevé les identifiants, créé les tables et au moins une FK réelle.
 - [ ] Les imports, les jointures et les nombres de lignes ont été contrôlés.
 - [ ] J'ai défini des classes OWL et les propriétés objet/littéral.
 - [ ] J'ai saisi mes mappings OBDA dans Protégé, exécuté chaque SQL source.

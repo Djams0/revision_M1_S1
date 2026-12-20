@@ -8,3 +8,6 @@ SELECT ?objet WHERE {
 }
 # Attendu : une IRI par instance mappée ; vérifier COUNT SQL.
 # Suite : 02_jointure.rq
+
+# Vérification : comparer le nombre d’IRI distinctes et COUNT(*) sur la table correspondante.
+# Question : que désigne le sujet quand son titre n’est pas unique ?

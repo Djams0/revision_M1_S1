@@ -16,3 +16,7 @@
 | Capture illisible | taille/zoom | réorganiser fenêtre, garder plein écran |
 
 [FAQ Ontop](https://ontop-vkg.org/guide/troubleshooting/faq.html) · [TP officiel](https://par.moodle.lecnam.net/mod/resource/view.php?id=997033)
+
+| JSON non lisible ou hash incorrect | version, longueur, source | recopier le lien du tag et re-télécharger ; ne pas analyser une page HTML |
+| Plusieurs studios dans une cellule | relation N-N | réfléchir à une table de liaison, conserver les noms sources |
+| Studio sans identifiant | noms absents/variantes | documenter une règle locale et valider les paires avant import |
