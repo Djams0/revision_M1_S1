@@ -1,0 +1,17 @@
+[PrefixDeclaration]
+ex: https://example.org/biblio#
+xsd: http://www.w3.org/2001/XMLSchema#
+
+[MappingDeclaration] @collection [[
+mappingId     genre
+target        <https://example.org/biblio/id/genre/{id}> a ex:Genre ; ex:nomGenre {nom}^^xsd:string .
+source        SELECT id, nom FROM genre
+
+mappingId     editeur
+target        <https://example.org/biblio/id/editeur/{id}> a ex:Editeur ; ex:nomEditeur {nom}^^xsd:string .
+source        SELECT id, nom FROM editeur
+
+mappingId     livre
+target        <https://example.org/biblio/id/livre/{id}> a ex:Livre ; ex:titre {titre}^^xsd:string ; ex:pages {pages}^^xsd:integer ; ex:aGenre <https://example.org/biblio/id/genre/{genre_id}> ; ex:publiePar <https://example.org/biblio/id/editeur/{editeur_id}> .
+source        SELECT id, titre, pages, genre_id, editeur_id FROM livre
+]]

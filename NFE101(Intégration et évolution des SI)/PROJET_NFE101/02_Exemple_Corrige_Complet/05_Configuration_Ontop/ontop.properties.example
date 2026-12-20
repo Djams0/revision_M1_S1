@@ -1,0 +1,5 @@
+# Modèle MySQL : valeurs locales à compléter, ne jamais commiter de secret.
+jdbc.url=jdbc:mysql://localhost:3306/bibliotheque_obda?serverTimezone=UTC
+jdbc.driver=com.mysql.cj.jdbc.Driver
+jdbc.user=UTILISATEUR_LOCAL
+jdbc.password=
