@@ -9,13 +9,15 @@
 
 **Le parcours :** données ouvertes → tables SQL et FK → ontologie OWL → JDBC et mappings Ontop → trois requêtes SPARQL → ton PDF.
 
+**Comment utiliser le TP officiel :** suis les pages 2 à 5 en parallèle des étapes ci-dessous. Le TP regroupe RH et projets dans une seule base pour Protégé. Les pages 6 à 8 (multi-sources en CLI) sont un approfondissement, pas une étape du mini-projet. L'exemple du dossier est autonome : inutile de refaire tout le TP avant de commencer.
+
 ## 0. Installer — 45 à 90 min
 
-**Objectif :** disposer de MySQL et de Protégé Desktop avec Ontop (comme dans le TP, pas WebProtégé).
+**Objectif :** disposer de MySQL et de Protégé Desktop avec Ontop (TP p. 2, étape 1 ; README de `1base.zip`, prérequis). Pas de WebProtégé.
 
 1. Si MySQL est déjà installé, garde-le. Sinon installe [MySQL Community Server 8.4 LTS pour Windows](https://dev.mysql.com/downloads/mysql/8.4.html), port local 3306, service démarré ; garde ton mot de passe en local. Ouvre MySQL Command Line Client, connecte-toi et exécute `SELECT VERSION();`. Si tu utilises déjà XAMPP du cours, vérifie le moteur (MySQL/MariaDB) et son pilote JDBC ; ne lance pas un second serveur.
-2. Télécharge [Ontop-Protégé Desktop 5.5.0 (Windows)](https://github.com/ontop/ontop/releases/tag/ontop-5.5.0), extrais le bundle Windows puis lance `run.bat`. [Documentation d'installation](https://ontop-vkg.org/tutorial/basic/setup.html). Version conseillée, non imposée et non testée ici sur Windows.
-3. Télécharge [Connector/J](https://dev.mysql.com/downloads/connector/j/) (version compatible avec ton Java/MySQL), extrais le JAR. Dans Protégé : File → Preferences → JDBC Drivers → Add, classe `com.mysql.cj.jdbc.Driver`, fichier JAR. Dans Window → Tabs, active Ontop Mappings et Ontop SPARQL.
+2. Télécharge [Ontop-Protégé Desktop 5.5.0 (Windows)](https://github.com/ontop/ontop/releases/tag/ontop-5.5.0), extrais le bundle Windows puis lance `run.bat`. [Documentation d'installation](https://ontop-vkg.org/tutorial/basic/setup.html). Le README du TP recommande Java 11 ou 17 : utilise le Java inclus dans le bundle, s'il est fourni. Version conseillée, non imposée et non testée ici sur Windows.
+3. Télécharge [Connector/J](https://dev.mysql.com/downloads/connector/j/) (version compatible avec ton Java/MySQL), extrais le JAR. Dans Protégé : Preferences/Settings → JDBC Drivers → Add, classe `com.mysql.cj.jdbc.Driver`, fichier JAR. La classe Java et le nom du fichier `.jar` sont deux champs différents. Dans Window → Tabs, active Ontop Mappings et Ontop SPARQL.
 4. Si nécessaire, dans le terminal PowerShell de ton dépôt : `git fetch origin`, puis `git switch nfe101-parcours-simple` (si absent localement : `git switch --track origin/nfe101-parcours-simple`). Ouvre le dossier PROJET_NFE101 dans VS Code.
 
 - [ ] MySQL répond et les onglets Ontop sont visibles.
@@ -50,7 +52,9 @@
 
 ## 2. Créer et remplir ma base SQL — 45 min
 
-**Objectif :** une PK identifie un objet, une FK permet de le relier à un autre.
+**Objectif :** une PK identifie un objet, une FK permet de le relier à un autre (TP p. 2, étape 2).
+
+Si tu ouvres le ZIP de la professeure, le véritable script fourni est `1base/scripts/integration-rh-projets.sql` ; il crée une seule base `integration-rh-projets` avec 4 tables. Le README du ZIP cite aussi des fichiers `rh.sql` et `projets.sql` qui ne sont pas présents : ignore ces références. Ne lance pas ce script dans ta base personnelle (il supprime/recrée les tables du TP).
 
 **Essai sur le corrigé :** dans MySQL Command Line Client, crée une base de test neuve :
 ```sql
@@ -65,7 +69,7 @@ Puis exécute le fichier [base.sql](Exemple_Termine/base.sql) : dans le client M
 
 ## 3. Construire mon ontologie OWL — 45 min
 
-**Objectif :** décrire le sens des données, pas copier toutes les lignes SQL. RDF = sujet, propriété, objet ; une IRI identifie une ressource.
+**Objectif :** décrire le sens des données, pas copier toutes les lignes SQL (TP p. 2–3, étape 3). RDF = sujet, propriété, objet ; une IRI identifie une ressource. L'ontologie décrit le domaine, indépendamment du nom des tables.
 
 **Exemple :** ouvre [ontologie.ttl](Exemple_Termine/ontologie.ttl) dans Protégé. Deux classes (Region, Departement), une propriété objet (appartientA), deux propriétés de données (nomRegion, nomDepartement).
 
@@ -79,7 +83,7 @@ Puis exécute le fichier [base.sql](Exemple_Termine/base.sql) : dans le client M
 
 ## 4. Connecter Ontop — 15 à 30 min
 
-**Objectif :** JDBC est le pont entre Protégé et MySQL.
+**Objectif :** JDBC est le pont entre Protégé et MySQL (TP p. 4, étape 5). On connecte la base avant de tester les SELECT des mappings. Le TP indique une URL de connexion, un compte et un pilote ; adapte-les à ta machine. Utilise une seule base pour le plugin Protégé.
 
 1. Ouvre l'ontologie du corrigé, Ontop Mappings → Connection parameters. URL : `jdbc:mysql://localhost:3306/nfe101_exemple?serverTimezone=UTC`, driver : `com.mysql.cj.jdbc.Driver`, utilisateur et mot de passe locaux. Clique Test Connection.
 2. Reproduis sur ton ontologie personnelle avec **ta** base. Ne stocke ni n'affiche de mot de passe dans le dépôt ou le rapport. Si échec, vérifie serveur, port, nom de base et pilote.
@@ -88,19 +92,21 @@ Puis exécute le fichier [base.sql](Exemple_Termine/base.sql) : dans le client M
 
 ## 5. Créer mes mappings — 45 min
 
-**Objectif :** un mapping dit à Ontop où lire la donnée (SOURCE = SQL) et comment la transformer (TARGET = RDF).
+**Objectif :** un mapping dit à Ontop où lire la donnée (SOURCE = SQL) et comment la transformer (TARGET = RDF) (TP p. 3, étape 4).
+
+**Attention au corrigé officiel :** le fichier `1base/obda/integration-rh-projets.obda` brut n'a pas été chargé par Ontop CLI 5.5.0 lors de mon contrôle (commentaires et déclaration de préfixes). Pour apprendre, privilégie la saisie des règles dans les menus Protégé ou notre OBDA validé, plutôt qu'importer sans vérification le fichier ancien. N'utilise pas ses identifiants de connexion.
 
 **Exemple :** lis [ontologie.obda](Exemple_Termine/ontologie.obda). Le mapping région construit l'IRI `.../region/{code_region}`. Le mapping département utilise exactement cette même IRI comme objet de `ex:appartientA` : c'est ainsi que la FK devient une relation RDF.
 
-1. Dans Protégé, Ontop Mappings → Mapping Manager → +/New. Exemple : SOURCE `SELECT code_region, nom FROM region` ; TARGET : voir fichier OBDA. Clique Execute SQL query, vérifie les colonnes, enregistre. Si le fichier est déjà chargé, inspecte les règles plutôt que les dupliquer.
+1. Dans Protégé, Ontop Mappings → Mapping Manager → +/New. Exemple : SOURCE `SELECT code_region, nom FROM region` ; TARGET : voir fichier OBDA. Clique Execute the SQL query, vérifie les colonnes, enregistre. Si le fichier est déjà chargé, inspecte les règles plutôt que les dupliquer. Si `ex:` n'est pas reconnu, vérifie le préfixe du vocabulaire ou utilise les IRI complètes du fichier.
 2. Reproduis la méthode pour les deux tables de ton projet. Chaque `{colonne}` du target doit exister dans le SELECT. Utilise exactement le même gabarit d'IRI du parent dans les deux mappings.
-3. Sauvegarde (ontologie + fichier .obda), puis Reasoner → Ontop → Start reasoner. Après changement, stop/start. Ne sélectionne pas HermiT pour ce TP.
+3. Sauvegarde (ontologie + fichier .obda), puis Reasoner → Ontop → Start reasoner. Après changement, stop/start. Ne sélectionne pas HermiT pour ce TP. Le TP p. 5 propose aussi Ontop → Export R2RML mapping : option de sauvegarde supplémentaire ; le mini-projet impose les mappings OBDA, pas la matérialisation ni le serveur multi-sources. Garde le fichier de configuration JDBC en local.
 
 - [ ] Mes SELECT sources fonctionnent, les mappings sont enregistrés et Ontop démarre. Capture la saisie des mappings dans Protégé.
 
 ## 6. Mes trois requêtes SPARQL — 30 à 45 min
 
-**Objectif :** interroger le vocabulaire OWL sans écrire directement du SQL (Ontop le traduit).
+**Objectif :** interroger le vocabulaire OWL sans écrire directement du SQL (Ontop le traduit, TP p. 4–5, étape 6). L'interrogation repose sur les données SQL, pas un graphe statique.
 
 Ouvre [requetes.sparql](Exemple_Termine/requetes.sparql). Dans l'onglet Ontop SPARQL du corrigé, colle chaque bloc séparément, puis Run query. [Résultats vérifiés](Exemple_Termine/RESULTATS.md) : 12 instances, 12 relations, 4 après filtre.
 
@@ -109,7 +115,7 @@ Ouvre [requetes.sparql](Exemple_Termine/requetes.sparql). Dans l'onglet Ontop SP
 2. Jointure implicite par propriété objet : associer chaque anime à un studio.
 3. Filtre : une condition pertinente sur une valeur réelle, par exemple un nombre d'épisodes connu.
 
-Compare chaque résultat à ton SQL et explique ce que tu observes. Si vide, vérifie le préfixe, la FK et les IRI. Si filtre incorrect, vérifie type et valeur. [TP SPARQL et corrigé](https://par.moodle.lecnam.net/course/section.php?id=446865).
+Compare chaque résultat à ton SQL et explique ce que tu observes. Le troisième exemple RH du TP peut associer le rôle d'un employé au mauvais projet lorsque l'employé participe à plusieurs projets (constaté en test local). Notre exemple à deux tables évite ce problème ; ne copie pas cette modélisation des rôles pour les anime. Si vide, vérifie le préfixe, la FK et les IRI. Si filtre incorrect, vérifie type et valeur. [TP SPARQL et corrigé](https://par.moodle.lecnam.net/course/section.php?id=446865).
 
 - [ ] Trois requêtes personnelles exécutées dans Protégé, trois captures plein écran, résultats vérifiés.
 
@@ -131,4 +137,4 @@ Les captures doivent montrer l'intégralité de l'écran, barres/rubans du haut 
 - [ ] Je peux expliquer quelle FK produit quel triplet, et comment SPARQL obtient le résultat.
 - [ ] Je dépose le PDF moi-même sur [Moodle](https://par.moodle.lecnam.net/mod/assign/view.php?id=997101) et vérifie le statut.
 
-**Sources pédagogiques :** énoncé officiel et TP RDB/RDF en tête de page ; [RDF/RDFS](https://par.moodle.lecnam.net/course/section.php?id=446863), [OWL](https://par.moodle.lecnam.net/course/section.php?id=446864), [SPARQL](https://par.moodle.lecnam.net/course/section.php?id=446865). Le précédent audit Moodle a couvert les supports et le TP accessibles ; certains enregistrements et archives SharePoint n'ont pas été vérifiés. Le tutoriel ne prétend pas les remplacer.
+**Sources pédagogiques :** énoncé officiel et TP RDB/RDF en tête de page ; [RDF/RDFS](https://par.moodle.lecnam.net/course/section.php?id=446863), [OWL](https://par.moodle.lecnam.net/course/section.php?id=446864), [SPARQL](https://par.moodle.lecnam.net/course/section.php?id=446865). Le TP (8 pages) et le ZIP `1base` fournis par l'étudiant ont été relus directement. Contrôle de compatibilité de l'OBDA officiel : Ontop CLI 5.5.0 + H2 en mode MySQL ; après normalisation locale du fichier OBDA, la première requête fonctionne, mais la troisième renvoie 7 lignes pour 5 participations (association des rôles). Le TP demeure la référence de méthode ; son import sous Protégé Desktop Windows n'a pas été testé. Le précédent audit Moodle a couvert les supports accessibles ; certains enregistrements et archives SharePoint n'ont pas été vérifiés.
