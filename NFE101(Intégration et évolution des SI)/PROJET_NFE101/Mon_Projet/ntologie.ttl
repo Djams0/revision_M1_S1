@@ -1,10 +1,10 @@
-@prefix : <http://example.org/nfe101/anime#> .
+@prefix : <http://www.semanticweb.org/manso/ontologies/2026/11/untitled-ontology-2/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@base <http://example.org/nfe101/anime> .
+@base <http://www.semanticweb.org/manso/ontologies/2026/11/untitled-ontology-2/> .
 
 <http://example.org/nfe101/anime> rdf:type owl:Ontology .
 
@@ -12,13 +12,13 @@
 #    Object Properties
 #################################################################
 
-###  http://www.semanticweb.org/manso/ontologies/2026/11/untitled-ontology-2/estLieA
+###  http://example.org/nfe101/anime#estLieA
 :estLieA rdf:type owl:ObjectProperty ;
          rdfs:domain :anime ;
          rdfs:range :anime .
 
 
-###  http://www.semanticweb.org/manso/ontologies/2026/11/untitled-ontology-2/produitPar
+###  http://example.org/nfe101/anime#produitPar
 :produitPar rdf:type owl:ObjectProperty ;
             rdfs:domain :anime ;
             rdfs:range :studio .
@@ -28,55 +28,55 @@
 #    Data properties
 #################################################################
 
-###  http://www.semanticweb.org/manso/ontologies/2026/11/untitled-ontology-2/annee
+###  http://example.org/nfe101/anime#annee
 :annee rdf:type owl:DatatypeProperty ;
        rdfs:domain :anime ;
        rdfs:range xsd:integer .
 
 
-###  http://www.semanticweb.org/manso/ontologies/2026/11/untitled-ontology-2/dureeSecondes
+###  http://example.org/nfe101/anime#dureeSecondes
 :dureeSecondes rdf:type owl:DatatypeProperty ;
                rdfs:domain :anime ;
                rdfs:range xsd:integer .
 
 
-###  http://www.semanticweb.org/manso/ontologies/2026/11/untitled-ontology-2/episodes
+###  http://example.org/nfe101/anime#episodes
 :episodes rdf:type owl:DatatypeProperty ;
           rdfs:domain :anime ;
           rdfs:range xsd:integer .
 
 
-###  http://www.semanticweb.org/manso/ontologies/2026/11/untitled-ontology-2/nomStudio
+###  http://example.org/nfe101/anime#nomStudio
 :nomStudio rdf:type owl:DatatypeProperty ;
            rdfs:domain :studio ;
            rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/manso/ontologies/2026/11/untitled-ontology-2/saison
+###  http://example.org/nfe101/anime#saison
 :saison rdf:type owl:DatatypeProperty ;
         rdfs:domain :anime ;
         rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/manso/ontologies/2026/11/untitled-ontology-2/score
+###  http://example.org/nfe101/anime#score
 :score rdf:type owl:DatatypeProperty ;
        rdfs:domain :anime ;
        rdfs:range xsd:decimal .
 
 
-###  http://www.semanticweb.org/manso/ontologies/2026/11/untitled-ontology-2/statut
+###  http://example.org/nfe101/anime#statut
 :statut rdf:type owl:DatatypeProperty ;
         rdfs:domain :anime ;
         rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/manso/ontologies/2026/11/untitled-ontology-2/titre
+###  http://example.org/nfe101/anime#titre
 :titre rdf:type owl:DatatypeProperty ;
        rdfs:domain :anime ;
        rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/manso/ontologies/2026/11/untitled-ontology-2/type
+###  http://example.org/nfe101/anime#type
 :type rdf:type owl:DatatypeProperty ;
       rdfs:domain :anime ;
       rdfs:range xsd:string .
@@ -86,11 +86,11 @@
 #    Classes
 #################################################################
 
-###  http://www.semanticweb.org/manso/ontologies/2026/11/untitled-ontology-2/anime
+###  http://example.org/nfe101/anime#anime
 :anime rdf:type owl:Class .
 
 
-###  http://www.semanticweb.org/manso/ontologies/2026/11/untitled-ontology-2/studio
+###  http://example.org/nfe101/anime#studio
 :studio rdf:type owl:Class .
 
 
