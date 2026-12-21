@@ -1,8 +1,0 @@
-# Demande : quels livres ont strictement plus de 250 pages ?
-PREFIX ex: <https://example.org/biblio#>
-SELECT ?livre ?titre ?pages WHERE {
-  ?livre a ex:Livre ; ex:titre ?titre ; ex:pages ?pages .
-  # Comparaison numérique grâce au type xsd:integer.
-  FILTER (?pages > 250)
-}
-ORDER BY ?livre

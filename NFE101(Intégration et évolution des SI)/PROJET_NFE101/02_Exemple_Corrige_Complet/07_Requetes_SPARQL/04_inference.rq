@@ -1,6 +1,0 @@
-# Facultatif : Livre est sous-classe de Document.
-PREFIX ex: <https://example.org/biblio#>
-SELECT ?document WHERE {
-  ?document a ex:Document .
-}
-ORDER BY ?document

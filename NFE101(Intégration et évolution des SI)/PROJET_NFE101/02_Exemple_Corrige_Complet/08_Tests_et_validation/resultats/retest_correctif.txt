@@ -1,8 +1,0 @@
-Relance corrective le 20/12/2026, Ontop CLI 5.5.0 + H2 2.3.232, Linux OpenJDK 21.
-Commande : python tester_cli_h2.py --ontop /chemin/ontop --h2 /chemin/h2.jar
-Extrait authentique de la sortie (lignes PASS) :
-PASS 01_instances : 4 lignes
-PASS 02_jointure : 4 lignes
-PASS 03_filtre : 2 lignes
-PASS 04_inference : 4 lignes
-4/4 requêtes Ontop conformes ; GUI Protégé et MySQL non testés ici.

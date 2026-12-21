@@ -1,9 +1,0 @@
-[PrefixDeclaration]
-ex: https://example.org/a-remplacer#
-xsd: http://www.w3.org/2001/XMLSchema#
-
-[MappingDeclaration] @collection [[
-mappingId     TODO_mapping
-target        <https://example.org/a-remplacer/id/{id}> a ex:TODO_Class .
-source        SELECT id FROM TODO_table
-]]
