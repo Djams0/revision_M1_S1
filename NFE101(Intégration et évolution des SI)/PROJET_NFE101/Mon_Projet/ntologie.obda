@@ -11,5 +11,11 @@ mappingId	Mapping_Studio
 target		<http://example.org/nfe101/anime#studio/{id_studio}> a <http://example.org/nfe101/anime#studio> ; <http://example.org/nfe101/anime#nomStudio> {nom}^^xsd:string . 
 source		SELECT id_studio, nom
 			FROM studio
+
+mappingId	Mapping_Anime
+target		<http://example.org/nfe101/anime#anime/{id_anime}> a <http://example.org/nfe101/anime#anime> ; <http://example.org/nfe101/anime#titre> {titre}^^xsd:string ; <http://example.org/nfe101/anime#type> {type}^^xsd:string ; <http://example.org/nfe101/anime#episodes> {episodes}^^xsd:integer ; <http://example.org/nfe101/anime#statut> {statut}^^xsd:string ; <http://example.org/nfe101/anime#dureeSecondes> {duree_secondes}^^xsd:string ; <http://example.org/nfe101/anime#saison> {saison}^^xsd:string ; <http://example.org/nfe101/anime#annee> {annee}^^xsd:string ; <http://example.org/nfe101/anime#score> {score}^^xsd:string . 
+source		SELECT id_anime, titre, type, statut, episodes,
+			       duree_secondes, saison, annee, score
+			FROM anime
 ]]
 
