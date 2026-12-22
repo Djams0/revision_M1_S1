@@ -17,5 +17,15 @@ target		<http://example.org/nfe101/anime#anime/{id_anime}> a <http://example.org
 source		SELECT id_anime, titre, type, statut, episodes,
 			       duree_secondes, saison, annee, score
 			FROM anime
+
+mappingId	Mapping_ProduitPar
+target		<http://example.org/nfe101/anime#anime/{id_anime}> <http://example.org/nfe101/anime#produitPar> <http://example.org/nfe101/anime#studio/{id_studio}> . 
+source		SELECT id_anime, id_studio
+			FROM anime
+
+mappingId	Mapping_EstLieA
+target		<http://example.org/nfe101/anime#anime/{id_anime}> <http://example.org/nfe101/anime#estLieA> <http://example.org/nfe101/anime#anime/{id_anime_lie}> . 
+source		SELECT id_anime, id_anime_lie
+			FROM relation
 ]]
 
