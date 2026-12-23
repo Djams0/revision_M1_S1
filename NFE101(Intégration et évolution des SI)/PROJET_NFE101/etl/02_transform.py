@@ -24,7 +24,6 @@ df = df.astype({"annee": int, "duree_secondes": int}).round({"score": 2})
 
 
 # 4. Identifiant : garde les numéros MyAnimeList d'une liste de liens.
-# Exemple : "https://myanimelist.net/anime/12345" -> 12345
 def trouver_ids(liens):
     return [int(lien.split("/")[-1]) for lien in liens if "myanimelist.net/anime/" in lien]
 
