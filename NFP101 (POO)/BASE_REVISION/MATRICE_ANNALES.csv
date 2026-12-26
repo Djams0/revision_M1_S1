@@ -1,0 +1,82 @@
+annee,session,question,type_question,notion,langage,points,source_id,correction_id,priorite,observations
+2025-2026,blanc,E1 Q1,QCM,C07 - Comparaison composition et héritage,général,,ANN-00,COR-00,prioritaire,p. 1 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q2,QCM,C07 - Degré de dépendance entre classes,général,,ANN-00,COR-00,prioritaire,p. 1 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q3,QCM,C07 - Faible couplage,général,,ANN-00,COR-00,prioritaire,p. 1 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q4,QCM,C07 - Composition et cycle de vie,général,,ANN-00,COR-00,prioritaire,p. 2 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q5,QCM,C06 - Substituabilité,général,,ANN-00,COR-00,prioritaire,p. 2 ; E1 total 7 pts ; correction non consultée ; mention de 4 pts dans le titre de Q5 incompatible/ambiguë avec E1 à 7 pts ; ne pas additionner
+2025-2026,blanc,E1 Q6,QCM,C04 - Appels polymorphes plutôt que tests de type,général,,ANN-00,COR-00,prioritaire,p. 2 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q7,QCM,C10 - Sélection dynamique et virtual,C++,,ANN-00,COR-00,importante,p. 2 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q8,QCM,C11 - Prototype et classe,JavaScript/Java,,ANN-00,COR-00,importante,p. 2 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q9,QCM,C04 - Duck typing,Python,,ANN-00,COR-00,prioritaire,p. 3 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q10,QCM,C05 - Interfaces et classes abstraites,Java,,ANN-00,COR-00,prioritaire,p. 3 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q11,QCM,C04 - Type déclaré et cast d'une référence,général,,ANN-00,COR-00,prioritaire,p. 3 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q12,QCM,C11 - Création et modification dynamique d'objets,JavaScript/Java,,ANN-00,COR-00,importante,p. 3 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q13,QCM,C08 - Espace local et paramètres,Python,,ANN-00,COR-00,importante,p. 3 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q14,QCM,C03 - Initialisation héritée,Python,,ANN-00,COR-00,prioritaire,p. 4 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q15,QCM,C02 - Allocation des objets,C++,,ANN-00,COR-00,prioritaire,p. 4 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q16,QCM,C08 - Import et espace de noms,Python,,ANN-00,COR-00,importante,p. 4 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q17,QCM,C03 - Héritage multiple entre classes,Java/Python/C++,,ANN-00,COR-00,prioritaire,p. 4 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q18,QCM,C02 - Fuite de référence mutable par getter,Java,,ANN-00,COR-00,prioritaire,p. 4 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q19,QCM,C07 - Responsabilité unique et simplicité,général,,ANN-00,COR-00,prioritaire,p. 5 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q20,QCM,C02 - Isolation mémoire entre processus,général,,ANN-00,COR-00,prioritaire,p. 5 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E1 Q21,QCM,C01 - Membres de classe et static,général,,ANN-00,COR-00,prioritaire,p. 5 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q1,QCM,C04 - Réduction des traitements par cas,général,,ANN-01,COR-01,prioritaire,p. 2 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q2,QCM,C02 - Bénéfices de l'encapsulation,général,,ANN-01,COR-01,prioritaire,p. 2 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q3,QCM,C01 - État et comportement des objets,général,,ANN-01,COR-01,prioritaire,p. 2 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q4,QCM,C01 - Instanciation,général,,ANN-01,COR-01,prioritaire,p. 2 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q5,QCM,"C07 - Cohésion, couplage, responsabilité",général,,ANN-01,COR-01,prioritaire,p. 2-3 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q6,QCM,C01 - Principes fondamentaux de POO,général,,ANN-01,COR-01,prioritaire,p. 3 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q7,QCM,C03 - Relation de spécialisation,général,,ANN-01,COR-01,prioritaire,p. 3 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q8,QCM,C09 - Typage statique/dynamique,Python/Java/C++/JavaScript,,ANN-01,COR-01,importante,p. 3 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q9,QCM,C04 - Polymorphisme statique/dynamique,général,,ANN-01,COR-01,prioritaire,p. 3 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q10,QCM,C02 - Immutabilité des chaînes,Java/Python,,ANN-01,COR-01,prioritaire,p. 3 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q11,QCM,C05 - Interface publique et API,général,,ANN-01,COR-01,prioritaire,p. 3-4 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q12,QCM,C01 - Objets et modélisation,général,,ANN-01,COR-01,prioritaire,p. 4 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q13,QCM,C09 - Compilation Java et bytecode,Java,,ANN-01,COR-01,importante,p. 4 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q14,QCM,C10 - Gestion mémoire,C++,,ANN-01,COR-01,importante,"p. 4 ; E1 total 7 pts ; correction non consultée ; distinguer gestion explicite et RAII, ne pas déduire une obligation générale de new/delete"
+2025-2026,1,E1 Q15,QCM,C09 - Point d'entrée Java,Java,,ANN-01,COR-01,importante,p. 4 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q16,QCM,C11 - Modèle prototypal,JavaScript,,ANN-01,COR-01,importante,p. 4 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q17,QCM,C08 - Opérateurs booléens,Python,,ANN-01,COR-01,importante,p. 4-5 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q18,QCM,C02 - Immutabilité des tuples,Python,,ANN-01,COR-01,prioritaire,p. 5 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q19,QCM,C09 - Déclaration de package,Java,,ANN-01,COR-01,importante,p. 5 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q20,QCM,C09 - Types primitifs et références,Java,,ANN-01,COR-01,importante,p. 5 ; E1 total 7 pts ; correction non consultée
+2025-2026,1,E1 Q21,QCM,C08 - Modèle objet Python,Python,,ANN-01,COR-01,importante,p. 5 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q1,QCM,C02 - Accesseurs sélectifs et invariants,général,,ANN-02,,prioritaire,p. 2 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q2,QCM,C02 - Aliasing à la construction et par accesseur,Java,,ANN-02,,prioritaire,p. 2 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q3,QCM,C03 - Ordre des constructeurs,Java,,ANN-02,,prioritaire,p. 2 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q4,QCM,C03 - Appel de super dans l'initialisation,Python/Java,,ANN-02,,prioritaire,p. 2 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q5,QCM,C07 - Composition et comportement interchangeable,général,,ANN-02,,prioritaire,p. 2 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q6,QCM,C06 - Substituabilité,général,,ANN-02,,prioritaire,p. 3 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q7,QCM,C06 - Postcondition,général,,ANN-02,,prioritaire,p. 3 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q8,QCM,"C03 - Règles de redéfinition (visibilité, retour, exceptions)",Java,,ANN-02,,prioritaire,p. 3 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q9,QCM,C01 - État et comportement d'instance,général,,ANN-02,,prioritaire,p. 3 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q10,QCM,C01 - Existence des attributs d'instance,général,,ANN-02,,prioritaire,p. 3 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q11,QCM,C11 - Création d'objet sans classe,JavaScript,,ANN-02,,importante,p. 3-4 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q12,QCM,C02 - Pile et tas (modèle de cours),général,,ANN-02,,prioritaire,p. 4 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q13,QCM,C02 - Cadres d'appel et variables locales (modèle de cours),Java/Python,,ANN-02,,prioritaire,p. 4 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q14,QCM,C05 - Interface et rôle comportemental,général,,ANN-02,,prioritaire,p. 4 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q15,QCM,C10 - Paradigmes pris en charge,C++,,ANN-02,,importante,p. 4 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q16,QCM,C03 - Diamant en héritage multiple,général,,ANN-02,,prioritaire,p. 4 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q17,QCM,C08 - Ordre de résolution des méthodes (MRO),Python,,ANN-02,,importante,"p. 4-5 ; E1 total 7 pts ; correction non consultée ; la formulation de QCM est simplifiée (MRO C3), correction officielle nécessaire"
+2025-2026,2,E1 Q18,QCM,C11 - Chaîne de prototypes,JavaScript,,ANN-02,,importante,p. 5 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q19,QCM,C11 - Partage de méthodes via prototype,JavaScript,,ANN-02,,importante,p. 5 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q20,QCM,C10 - Ramasse-miettes selon langage,Java/Python/C++/JavaScript,,ANN-02,,importante,p. 5 ; E1 total 7 pts ; correction non consultée
+2025-2026,2,E1 Q21,QCM,C02 - Copie défensive et limites de final,Java,,ANN-02,,prioritaire,p. 5 ; E1 total 7 pts ; correction non consultée
+2025-2026,blanc,E2,analyse,C06 - Substitution de Liskov et préconditions,Java,,ANN-00,COR-00,prioritaire,p. 5-7 ; Justifier le respect ou la violation du contrat ; barème non explicite ; corrigé signalé non consulté
+2025-2026,blanc,E3 Q1,code,"C03 - Classe de base, état, constructeur et méthode polymorphe",Java ou Python,6,ANN-00,COR-00,prioritaire,p. 7-8 ; Écrire la classe de base et ses opérations ; corrigé signalé non consulté
+2025-2026,blanc,E3 Q2,code,"C03 - Classe fille, constructeur, redéfinition",Java ou Python,4,ANN-00,COR-00,prioritaire,p. 8 ; Écrire la spécialisation ; corrigé signalé non consulté
+2025-2026,blanc,E3 Q3,code,"C04 - Collection de sous-types, appels uniformes",Java ou Python,4,ANN-00,COR-00,prioritaire,"p. 8 ; Instancier, simuler puis parcourir ; corrigé signalé non consulté"
+2025-2026,1,E2 Q1,code,C05 - Définition d’un contrat commun,Java ou Python,,ANN-01,COR-01,prioritaire,p. 6 ; E2 total 7 pts ; interfaces Java ou ABC/Protocol/duck typing en Python ; corrigé signalé non consulté
+2025-2026,1,E2 Q2,code,"C01 - État, initialisation, mise à jour et implémentation du contrat",Java ou Python,,ANN-01,COR-01,prioritaire,p. 6 ; E2 total 7 pts ; suivre les règles de mise à jour ; corrigé signalé non consulté
+2025-2026,1,E2 Q3,code,C04 - Collection homogène de références polymorphes,Java ou Python,,ANN-01,COR-01,prioritaire,p. 7 ; E2 total 7 pts ; éviter de limiter la collection à un sous-type ; corrigé signalé non consulté
+2025-2026,1,E2 Q4,code,C04 - Parcours et délégation au comportement dynamique,Java ou Python,,ANN-01,COR-01,prioritaire,p. 7 ; E2 total 7 pts ; pas de test de type ; corrigé signalé non consulté
+2025-2026,1,E3 Q1,analyse,C07 - Diagnostic du couplage à des implémentations,Java (code fourni),,ANN-01,COR-01,prioritaire,p. 7-8 ; E3 total 7 pts ; expliquer les conséquences pour l’évolution ; corrigé signalé non consulté
+2025-2026,1,E3 Q2,code,C05 - Interface pour extraire une responsabilité,Java (code fourni),,ANN-01,COR-01,prioritaire,p. 8 ; E3 total 7 pts ; choix d’un autre langage non explicité ; corrigé signalé non consulté
+2025-2026,1,E3 Q3,code,C05 - Implémentation concrète du contrat,Java (code fourni),,ANN-01,COR-01,prioritaire,p. 8 ; E3 total 7 pts ; choix d’un autre langage non explicité ; corrigé signalé non consulté
+2025-2026,1,E3 Q4,code,C07 - Composition avec collaborateur interchangeable,Java (code fourni),,ANN-01,COR-01,prioritaire,p. 8 ; E3 total 7 pts ; changer le collaborateur à l’exécution ; corrigé signalé non consulté
+2025-2026,2,E2 Q1a,code,C05 - Contrat Java commun et modifications ciblées,Java,,ANN-02,,prioritaire,p. 6-7 ; E2 Q1 total 3 pts ; déclarer le comportement commun ; corrigé non localisé
+2025-2026,2,E2 Q1b,code,C04 - Boucle polymorphe sans instanceof ni cast,Java,,ANN-02,,prioritaire,p. 7 ; E2 Q1 total 3 pts ; ne pas réécrire les classes non demandées ; corrigé non localisé
+2025-2026,2,E2 Q2a,code,C04 - Harmonisation de méthodes par duck typing,Python,,ANN-02,,prioritaire,p. 8 ; E2 Q2 total 3 pts ; aucune interface formelle nécessaire ; corrigé non localisé
+2025-2026,2,E2 Q2b,code,C04 - Rapport par appels uniformes,Python,,ANN-02,,prioritaire,p. 8 ; E2 Q2 total 3 pts ; extension sans modification du client ; corrigé non localisé
+2025-2026,2,E3 Q1,code,"C02 - Classe avec validation, accès et représentation textuelle",Java ou Python,4,ANN-02,,prioritaire,p. 8-9 ; Respecter toutes les contraintes de données ; corrigé non localisé
+2025-2026,2,E3 Q2,code,"C02 - Collection encapsulée, ajout/retrait, invariant global",Java ou Python (cohérent avec Q1),4,ANN-02,,prioritaire,p. 9 ; Ne jamais exposer directement la liste ; préserver la borne totale ; corrigé non localisé

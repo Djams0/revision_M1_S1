@@ -1,0 +1,8 @@
+# Sources pédagogiques privées et artefacts d'authentification : ne jamais commiter
+SOURCES/PRIVE_LOCAL/
+SOURCES/TELECHARGEMENTS/
+*.har
+*.cookie
+*.cookies
+.env
+.env.*
