@@ -1,45 +1,61 @@
-# Référentiel examen NFP101 — provisoire, pas de validation exhaustive
+# Référentiel examen NFP101 — au 26 décembre 2026
 
-## Modalités et incertitudes
+## 1. Modalités et hiérarchie des preuves
 
-| Question | Ce qui est établi | Provenance / statut |
+| Sujet | Statut | Source |
 |---|---|---|
-| Date et lieu | 30/01/2027, 9 h–11 h, amphi Jean Prouvé ; écrit présentiel 2 heures | [CNAM PUBLIC] PUB-02, p. 5, MAJ 17/12/2026 ; calendrier prévisionnel |
-| Valeur UE | 6 ECTS indiqués au catalogue | [CNAM PUBLIC] PUB-01 |
-| Validation et coefficients | Le catalogue institutionnel mentionne des devoirs de programmation et une épreuve finale d'analyse/réflexion, sans pondération détaillée | [CNAM PUBLIC] PUB-01 ; [A CONFIRMER] consignes actuelles, seuil propre UE/compensation, coefficients |
-| Documents, matériel | Anciennes sessions : papier autorisé ; calculatrice interdite ; électronique communicante éteinte/rangée | [ANNALE] ANN-01/02 p. 1 ; [A CONFIRMER] pour 2027 |
-| Forme | 21 QCM avec un ou plusieurs choix corrects + deux exercices non QCM sur chacun des trois sujets | [ANNALE] ANN-00/01/02 ; [A CONFIRMER] format actuel |
-| Cotation QCM | 7 pts globaux historiques, pas de règle explicite de pénalité/score par choix dans les sujets | [ANNALE] ; [A CONFIRMER] intégralité des règles actuelles |
-| Barèmes | Sessions réelles : 7+7+7 puis 7+6+8, indiqués à titre indicatif ; total brut 21, normalisation inconnue. Blanc ambigu | [ANNALE] ; aucune conversion sur 20 inventée |
-| Langages autorisés | S1 E2 : Java OU Python (3 formes possibles en Python) ; S2 E2 : deux volets Java ET Python ; S2 E3 Q1 choix Java/Python. S1 E3 code fourni Java sans choix explicite. | [ANNALE] ANN-01 E2/E3, ANN-02 E2/E3 ; [A CONFIRMER] consignes 2027 |
-| Code sur papier | Les sujets demandent du code de classe/méthodes ou fragments et parfois une justification. Donner exactement les signatures et le périmètre demandés. | [ANNALE] ANN-00 E2/E3, ANN-01 E2/E3, ANN-02 E2/E3 ; précision de notation et tolérance syntaxique inconnues |
-| Chapitres obligatoires ou exclus | Le programme public confirme les concepts fondamentaux et quatre langages (Java/Python systématiques, C++/JS ponctuels) ; aucune exclusion vérifiée | [CNAM PUBLIC] PUB-01 ; [A CONFIRMER] Moodle |
+| Première session | **[OFFICIEL] 30 janvier 2027, 9 h–11 h**, deux heures, examen écrit en salle, Jean Prouvé à Paris ; convocation à vérifier | ANN-OFF, 10/12/2026 ; FOR-02, 23/11/2026 ; PUB-02 p. 5 |
+| Identité | [OFFICIEL] pièce d'identité physique, une photo ne suffit pas | ANN-OFF |
+| Documents | [OFFICIEL] papier imprimé ou manuscrit autorisé (cours, notes, fiches) | FOR-02, réponse du 10/12 ; ANN-OFF |
+| Structure | [OFFICIEL] 3 exercices : un QCM du genre tests de chapitres et deux exercices du genre TD | FOR-02, 23/11 |
+| Langages | [OFFICIEL] Python ou Java imposé ou au choix ; C++ et/ou JS au QCM, aucun exercice de code dans ces deux derniers | FOR-02, 23/11 |
+| Rédaction sur papier | [OFFICIEL] code et compréhension Java/Python, explication des concepts ; entraînement sur papier nécessaire | FOR-02 ; M1007288 §3 |
+| Devoir Pendu | [OFFICIEL] facultatif, non pris en compte dans l'évaluation ; retour pédagogique | FOR-01, 25/11 ; ACT-01, 7/12 et 14/12 |
+| Optionnels | [OFFICIEL] approfondissements optionnels C++ et JS pas évalués (M1007304, M1007305, M1007314, M1007352) ; leurs concepts traités dans le socle restent au programme | M1007288 §6 ; FOR-02 |
+| Seconde session | [OFFICIEL] 5–10 avril 2027 ; 10 avril seulement probable ; absents ou non-validés de la première session admis | ANN-OFF |
+| Calculatrice et matériel communicant | [ANNALE] interdits / éteints et rangés en 2025–2026 ; [A CONFIRMER] consignes exactes 2027 | ANN-01 et ANN-02 p. 1 |
+| QCM | [ANNALE] 21 questions, 7 points indicatifs, vrai/faux, une ou plusieurs bonnes réponses ; grille séparée. Les tests Moodle suivent aussi le choix unique ou multiple | ANN-00/01/02 ; M1007295, M1007302, M1007312 |
+| Validation de l’UE | **[CNAM PUBLIC] 10/20 minimum par UE et aucune compensation** entre modules du Master SIBI HTT. | PUB-03, rubrique Modalités d’évaluation |
+| Barème | [A CONFIRMER] points 2027, règle de correction partielle, pénalités et éventuelle pondération des tests ; aucune formule spécifique confirmée par le professeur | FOR-02 ; M1007288 §2 ; anciennes annales |
+| Niveau de détail | [ANNALE] le préambule du corrigé S1 indique que sa rédaction est beaucoup plus détaillée qu'attendu des candidats ; ne garantit aucune tolérance syntaxique en 2027 | COR-01 p. 1 |
+| Périmètre | [OFFICIEL] chapitres 1 à 11 publiés et TD associés ; titres 12–13 visibles sans contenu au 26/12 ; aucune exclusion générale de ces titres annoncée | MOODLE-01, ACT-01 |
 
-**Divergence à éclaircir :** GIT-01, le guide préexistant, rapporte un devoir annoncé en novembre facultatif et hors évaluation, avec lien FOR-01. PUB-01 décrit en général une évaluation prenant en compte des devoirs et un examen final. Ce n'est pas forcément contradictoire (une activité précise peut être facultative), mais ni la pondération exacte ni le caractère facultatif du devoir ne sont confirmés pour 2026-2027. Ne pas traiter le guide Git comme une annonce officielle.
+**Contradiction apparente à ne pas masquer :** M1007288 est daté du 04/09/2025 et décrit une évaluation principalement via examen plus une petite part de devoirs. L'annonce actuelle FOR-01 précise que le devoir proposé le 25/11/2026 est non évalué. Priorité à cette annonce pour le devoir Pendu. Cela ne démontre ni un coefficient d'examen de 100 %, ni une note éliminatoire, ni l'absence de toute autre activité évaluée. Les tests affichent la meilleure note et un nombre de tentatives autorisées, ce qui ne prouve pas une part dans le résultat UE.
 
-## Compétences indispensables selon les preuves disponibles
+Les trois sujets historiques ont 21 QCM et deux exercices ; les deux sessions réelles affichent des totaux indicatifs de 21 points. Aucun mode officiel de conversion sur 20 ni cotation par proposition n'est donné. Le blanc a un barème ambigu (voir annales). Ne pas bâtir un objectif chiffré sur ces totaux.
 
-| Priorité provisoire | Capacité à vérifier seul | Preuves |
+## 2. Socle minimal de compétences [DEDUCTION]
+
+Pour viser la validation, sans garantir une note :
+
+1. Lire une classe : attributs d'instance ou de classe, constructeur, méthodes, visibilité ; écrire une petite classe complète dans les deux langages. (M1007307 p.1–9, M1007310/M1007315)
+2. Prédire la sortie et tracer un objet : distinction identité/égalité, alias, passage de référence par valeur en Java, affectations Python, mutation et réaffectation ; savoir dessiner pile et tas. (M1007316, M1007318/M1007322)
+3. Créer un objet cohérent et protéger ses invariants : validation dans le constructeur et les méthodes, copie défensive, ne pas donner des setters ou getters sans raison, collections et exceptions. (M1007324, M1007332, M1007334/M1007342, M1007372)
+4. Écrire une classe fille avec constructeur correctement chaîné, redéfinir avec la bonne signature, distinguer surcharge, redéfinition et liaison dynamique. (M1007355, M1007357/M1007359)
+5. Utiliser un type parent/interface en Java et un comportement commun en Python : parcours de collection et appel de méthode sans branche par sous-type ; expliquer substituabilité. (M1007360, EX-01/M1007365, EX-02/M1007374)
+6. Résoudre une petite conception : choisir entre héritage, composition et délégation ; isoler le contrat et rendre le collaborateur interchangeable. Identifier préconditions, postconditions, invariants et responsabilité. (M1007355, M1007366, ANN-01 E3)
+7. Répondre aux QCM sur distinctions des langages : Java statique et C++ statique, Python/JS dynamiques, prototypes JS, C++ mémoire/virtual/héritage multiple, Java packages/interfaces, Python portée/MRO/mutabilité. (M1007296, M1007307, M1007316, M1007344, M1007375)
+
+**Pour viser une marge de sécurité :** écrire les deux langages sans aide, justifier les choix et les cas limites ; maîtriser le contrat equals/hashCode, la résolution MRO, les protocoles/ABC, l'inversion de dépendance et ISP, le cycle de vie des ressources, les enums et la documentation ; ne pas limiter les révisions aux annales disponibles.
+
+## 3. Langages — exigences concrètes
+
+| Langage | Être capable de... | Erreurs à éviter |
 |---|---|---|
-| P1 | Écrire une classe complète : état, constructeur cohérent, paramètres et méthodes métier ; reconnaître classe/instance et membre statique | ANN-00 E3 ; ANN-01 E2 ; ANN-02 E3 |
-| P1 | Protéger les invariants, raisonner sur aliasing, copies, mutabilité et accès contrôlé | ANN-00 QCM 18 ; ANN-02 QCM 1,2,21 et E3 |
-| P1 | Écrire un parent et un enfant ; initialiser et redéfinir proprement ; déterminer la méthode effectivement appelée | ANN-00 E3 ; ANN-02 QCM 3,4,8 |
-| P1 | Définir un contrat, une interface et une implémentation ; traiter plusieurs types via une liste et des appels uniformes | ANN-01 E2 ; ANN-02 E2 ; ANN-00 E3 |
-| P1 | Expliquer LSP, précondition, postcondition et invariant ; repérer une violation de contrat | ANN-00 E2 ; ANN-02 QCM 6,7 et E3 |
-| P1 | Identifier un couplage fort ; extraire une responsabilité et déléguer à un collaborateur échangeable sans tests de type | ANN-01 E3 ; ANN-02 E2 ; ANN-00 QCM 1–6 |
-| P2 | Java/Python : types, syntaxe, statique/dynamique, constructeur, visibilité, collections, modules/packages, `self`, `super`, `__init__` | PUB-01 ; ANN-00/01/02 E1 ; ANN-01/02 E2/E3 |
-| P2 | C++ et JavaScript : reconnaître les différences de mémoire, héritage multiple, résolution dynamique et prototypes ; lire les notions de QCM | PUB-01 ; ANN-00 QCM 7,8,12,15,17 ; ANN-01 QCM 8,14,16 ; ANN-02 QCM 11,15,16,18–20 |
+| Java | class, champs privés, constructeur sans retour, static, extends, super, abstract, interface, implements, @Override, List/ArrayList, validation et exceptions, equals/hashCode, types/visibilité, enum, package/import | croiser type déclaré et objet réel ; omettre l'initialisation parent ; confondre == et equals, final et immutabilité profonde ; confondre tableau taille fixe et ArrayList |
+| Python | classes, __init__, self, attributs d'instance / classe, @classmethod, __str__, __eq__, listes/dicts, super(), duck typing, ABC/Protocol selon consigne, exceptions et modules | propriété confondue avec champ de classe ; muter une liste partagée, arguments par défaut mutables, oublier self, return, indentation, is vs ==, ordre MRO simplifié à tort |
+| C++ | comprendre typage, gestion de la mémoire, références/pointeurs, objets, virtual, héritage multiple et diamant ; concepts seulement au QCM | considérer tous les objets sur le tas, toutes les méthodes virtuelles ou le GC comme automatique |
+| JavaScript | distinguer prototypes, objets littéraux, classes ES6 comme syntaxe sur prototypes, dynamisme, typage et références | assimiler classes JS à Java ; supposer que les prototypes disparaissent avec ES6 |
 
-[DEDUCTION] Niveau minimal de maîtrise **opérationnel**, pas une garantie de 10/20 : comprendre les consignes, savoir écrire/prévoir du code simple sans aide, maîtriser encapsulation + interfaces + composition en Java et Python, justifier les QCM avec exemples/contre-exemples. Aucun calcul de note minimale fiable sans barème officiel. Pour augmenter la marge de sécurité, ajouter la résolution de cas complexes (héritage multiple/variance), l'analyse des pièges inter-langages et la lecture de code où le type déclaré diffère du type réel.
+[SYNTHESE] Le code manuscrit doit satisfaire explicitement l'interface et les règles métier. Définir les attributs, signatures, initialisation, contrôle des cas invalides, valeur de retour, appels et collection ; ne pas ajouter de milliers de lignes ou de décorations de code. Lorsqu'une question demande seulement un changement ciblé, ne pas réécrire inutilement le code fourni. Les corrigés officiels donnent des modèles et non une garantie de notation.
 
-## Pièges
+## 4. Pièges récurrents dans les annales
 
-- Ne pas supposer que le QCM est à réponse unique. La grille ancienne admet plusieurs réponses.
-- Ne pas assimiler `private` ou `final` à l'immuabilité du référent ; une collection mutable exposée fragilise les invariants.
-- Ne pas confondre la surcharge avec le choix dynamique d'une redéfinition.
-- Ne pas modifier le type réel d'un objet par un cast de référence ; ne pas fonder le client sur les classes concrètes si le contrat suffit.
-- Ne pas choisir l'héritage uniquement pour réutiliser du code. Expliquer le contrat et la relation.
-- Ne pas négliger Python en choisissant Java comme seul langage d'écriture (S2 demandait les deux).
-- Distinguer modèle de mémoire pédagogique et détail d'implémentation. En C++, RAII est déterminant ; pas seulement libération manuelle. En Python, la MRO C3 respecte des contraintes de linéarisation, pas simplement un parcours en profondeur. Clarifier les termes exacts des QCM ambigus via les corrigés avant mémorisation.
+- [ANNALE] ANN-00 E2, COR-00 p.2 : la classe fille ne doit pas renforcer les préconditions du parent ni introduire un comportement incompatible.
+- [ANNALE] ANN-01 E2/E3, COR-01 p.3–15 : déclarer un contrat et faire dépendre la collection/le client du contrat, pas des classes concrètes ; injecter et déléguer au collaborateur.
+- [ANNALE] ANN-02 E2 : supprimer les tests de type/casts inutiles en Java et Python. E3 : état valide, collection protégée et borne globale. Corrigé non localisé.
+- [ANNALE] QCM : plusieurs réponses possibles, confusions entre API et interface Java, classes et prototypes, immutabilité et constance de référence, pile et tas, type statique et dynamique. COR-01 p.1–2 fournit une grille et quelques explications.
+- [SYNTHESE] Un getter renvoyant une liste interne peut contourner une validation ; une copie superficielle ne protège pas les objets mutables imbriqués. Private seul ne garantit pas l'encapsulation.
+- [SYNTHESE] En Python super() suit le MRO ; l'ordre de recherche en diamant n'est pas simplement « gauche à droite » pour une hiérarchie arbitraire.
 
-Voir la [carte de notions](COURS/README.md), les [annales](ANNALES/README.md) et la [matrice](MATRICE_ANNALES.csv). Le référentiel sera révisé après consultation de Moodle et des corrigés ; aucune information marquée à confirmer ne devient certaine par répétition.
+Voir la [cartographie précise](COURS/README.md) et la [matrice question → support/TD/correction](MATRICE_ANNALES.csv). Les priorités ne sont ni des points ni une exclusion des notions non rencontrées.
