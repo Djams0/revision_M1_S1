@@ -1,8 +1,11 @@
 # Sources pédagogiques privées et artefacts d'authentification : ne jamais commiter
-SOURCES/PRIVE_LOCAL/
-SOURCES/TELECHARGEMENTS/
+/SOURCES/PRIVE_LOCAL/
+/SOURCES/TELECHARGEMENTS/
 *.har
 *.cookie
 *.cookies
 .env
 .env.*
+
+# Archive originale personnelle, même si déposée accidentellement à la racine
+NFP101_SOURCES_PERSONNELLES_*.zip

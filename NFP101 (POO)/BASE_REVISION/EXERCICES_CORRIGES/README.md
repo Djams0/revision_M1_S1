@@ -35,4 +35,19 @@ Les seules banques accessibles par relecture d'essais déjà terminés étaient 
 | M1007302 Langages | 3 | 30 / 20 | Java main, primitives/wrappers, bytecode, packages, Python opérateurs/tuples/objets, C++ mémoire/paradigmes, JS prototypes, historique |
 | M1007312 Classes | 2 | 20 / 20 | self, init, str, static et classmethod, getters, visibilité, allocation/instanciation, conventions, dynamisme et prototypes |
 
-54 libellés distincts dédupliqués par texte, avec feedback accessible ; pas un inventaire de l'intégralité des banques. Les 8 autres tests : références et mémoire, vie des objets, encapsulation, espaces de noms, héritage simple, polymorphisme, contrats et interfaces, héritage multiple. Leurs pages et modalités sont consultées, mais pas les questions/corrections : aucune nouvelle tentative n'a été créée. Ne pas publier des questions intégrales, données de notes, résultats ou feedback privés.
+54 libellés distincts dédupliqués par texte, avec feedback accessible ; pas un inventaire de l'intégralité des banques. Les huit autres pages ont été **revérifiées le 27/12/2026**. Toutes affichent le bouton de démarrage, sans lien de relecture, correction publique ou banque visible. La meilleure note est retenue pour chacun. Les points détaillés et pénalités par question ne sont pas accessibles. **0 question ou correction nouvelle consultable ; 0 tentative lancée.** Les notions suivantes sont celles des chapitres associés (pas les libellés de la banque).
+
+| Test | Tentatives | Notions à préparer d’après cours/TD (non inventaire de la banque) | Sources et corrections |
+|---|---:|---|---|
+| M1007321 Mémoire et références | 4 | pile/tas, identité, alias, passage des paramètres, tableaux/collections | M1007316, M1007318/M1007322, M1007319, M1007320/M1007323 |
+| M1020299 Vie des objets | 4 | durée de vie, construction, copies, égalité, mutabilité, ressources | M1007324, M1007327/M1007331 |
+| M1007341 Encapsulation | 4 | accès, invariant, fuite de référence, copie défensive, API | M1007332, M1007334/M1007335/M1007342, M1007339/M1007343 |
+| M1007330 Espaces de noms | 4 | portée, import, package, enum | M1007344, M1007346/M1007353, M1007348, M1007350/M1007354 |
+| M1007358 Héritage simple | 4 | spécialisation, constructeur parent, redéfinition, composition | M1007355, M1007357/M1007359 |
+| M1007364 Polymorphisme | 4 | dispatch dynamique, types, cast, LSP, duck typing | M1007360, M1007362, EX-01/M1007365 |
+| M1007371 Contrats et interfaces | 4 | signatures, pré/postconditions, invariant, interface Java, ABC/Protocol, délégation | M1007366, EX-02/M1007374 |
+| M1007378 Héritage multiple | 7 | diamant, MRO, rôle/interface, C++ virtual | M1007375, M1007377 ; MAN-01 non localisé |
+
+Aucun nouveau QCM artificiel n'a été généré. Ne jamais publier les questions intégrales, données de notes, relevés de tentatives ou feedback privés.
+
+Réexamen des ressources manquantes : le formulaire M1007373 ne présente pas de corrigé collectif du Pendu ; MAN-01 n'est pas visible dans le chapitre 11 ni dans le chapitre 12 vide ; MAN-02 n'est pas dans les 11 membres des ZIP. Le TD M1007346 p.1–2 le mentionne et M1007353 reste la correction accessible, sans fichier .py distinct. COR-02 reste non localisé. Aucune nouvelle annale visible.
