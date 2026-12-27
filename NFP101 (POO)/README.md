@@ -2,7 +2,9 @@
 
 **Objectif.** Écrire et lire du code où chaque objet a une responsabilité. Au bout de ce guide, tu dois pouvoir écrire une classe, protéger son état et faire travailler ensemble plusieurs implémentations d’une même interface.
 
-Écrit de 2 h le 30 janvier. L’annale de session 1 2025–2026 comporte un QCM, un exercice de polymorphisme d’interface et un exercice de réduction du couplage par composition. L’exercice d’interface offrait Java ou Python. Choisis pour les essais sur feuille le langage que tu écris le plus vite et travaille la lecture de l’autre. Le devoir annoncé en novembre est facultatif et hors évaluation. [Annale](https://par.moodle.lecnam.net/mod/resource/view.php?id=1007398) · [Devoir facultatif](https://par.moodle.lecnam.net/mod/forum/discuss.php?d=84568)
+**Référentiel principal : [BASE_REVISION](BASE_REVISION/README.md)**. C'est la source de vérité pour le programme, les supports, les TD/corrections, les annales et les modalités 2026–2027. Les exercices ci-dessous sont de courts entraînements pédagogiques, pas des exercices officiels.
+
+[OFFICIEL] Écrit sur feuille le samedi 30 janvier 2027, 9 h–11 h, documents papier autorisés : un QCM et deux exercices. **Apprends à lire ET à écrire Java et Python sur papier** : chacun peut être imposé, ou le choix peut être laissé. Le QCM peut porter sur C++ et JavaScript, sans exercice de rédaction de code dans ces deux langages. La deuxième session 2025–2026 inclut déjà une partie en Java et une en Python. Le Pendu est facultatif et hors évaluation. [Consignes](https://par.moodle.lecnam.net/mod/forumng/discuss.php?d=28784) · [Devoir facultatif](https://par.moodle.lecnam.net/mod/forum/discuss.php?d=84568)
 
 ## Les notions dans l’ordre
 
@@ -16,7 +18,7 @@
 | Contrat, interface, classe abstraite | Expliquer les méthodes attendues, leurs conditions et leurs effets. Une interface décrit un rôle. Une classe abstraite peut aussi porter un état et du code commun. |
 | Composition et couplage | Donner une responsabilité à un collaborateur et le recevoir via le constructeur. Un changement du collaborateur peut alors laisser le code appelant intact. |
 
-Retiens aussi le vocabulaire du QCM : espace de noms, package Java, module Python, types mutables, portée, type déclaré et type réel. Côté Python, le *duck typing* permet de passer un objet qui fournit le comportement attendu même sans interface déclarée explicitement. Les QCM d’anciennes sessions abordent parfois d’autres langages. Travaille d’abord le socle Java/Python et vérifie le périmètre actuel dans Moodle. [Cours](https://par.moodle.lecnam.net/course/view.php?id=30578)
+Retiens aussi le vocabulaire du QCM : espace de noms, package Java, module Python, types mutables, portée, type déclaré et type réel. Côté Python, le *duck typing* permet de passer un objet qui fournit le comportement attendu même sans interface déclarée explicitement. Les QCM peuvent porter sur C++ et JavaScript. Travaille d’abord le socle Java/Python dans les deux sens, puis les différences des quatre langages dans le référentiel. [Cours](https://par.moodle.lecnam.net/course/view.php?id=30578)
 
 ## Mise en route · Références et encapsulation (10 min)
 
@@ -131,7 +133,7 @@ Le rapport en mémoire ne respecte pas le contrat attendu d’un `FichierLocal`.
 ## Refaire Moodle dans l’ordre
 
 1. **Polymorphisme et interfaces.** Pour chaque appel, note le type de la variable, le type créé et le corps de méthode exécuté. Ensuite écris un exemple sans notes. [Exercices polymorphisme](https://par.moodle.lecnam.net/mod/resource/view.php?id=1007363) · [Exercices contrats](https://par.moodle.lecnam.net/mod/resource/view.php?id=1007370)
-2. **Annale session 1.** Fais le QCM en 25 min, l’interface et ses classes en 45 min, la composition en 35 min, puis relis 15 min. Dans l’exercice de programmation, commence par les signatures et une version simple de chaque méthode. Compare ensuite avec le corrigé, et réécris au propre les deux méthodes les plus difficiles. [Annale](https://par.moodle.lecnam.net/mod/resource/view.php?id=1007398) · [Corrigé](https://par.moodle.lecnam.net/mod/resource/view.php?id=1007399)
+2. **Annale session 1.** À titre de suggestion (pas un barème officiel), fais le QCM en 25 min, l’interface et ses classes en 45 min, la composition en 35 min, puis relis 15 min. Dans l’exercice de programmation, commence par les signatures et une version simple de chaque méthode. Compare ensuite avec le corrigé, et réécris au propre les deux méthodes les plus difficiles. [Annale](https://par.moodle.lecnam.net/mod/resource/view.php?id=1007398) · [Corrigé](https://par.moodle.lecnam.net/mod/resource/view.php?id=1007399)
 3. **Deuxième essai.** Fais le sujet blanc sans ordinateur. Une réponse de QCM est solide si tu peux donner un exemple ou un contre-exemple. [Sujet blanc](https://par.moodle.lecnam.net/mod/resource/view.php?id=1007396) · [Corrigé](https://par.moodle.lecnam.net/mod/resource/view.php?id=1007285)
 
-**Prêt pour la prochaine étape** si tu peux expliquer `b = a`, écrire de mémoire constructeur/interface/implémentation, et justifier un choix de composition avec le contrat que tu veux préserver.
+**Prêt pour la prochaine étape** si tu peux expliquer `b = a`, écrire de mémoire constructeur/interface/implémentation en Java et leur équivalent Python, et justifier un choix de composition avec le contrat que tu veux préserver.

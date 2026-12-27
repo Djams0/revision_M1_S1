@@ -1,4 +1,4 @@
-# Référentiel examen NFP101 — au 26 décembre 2026
+# Référentiel examen NFP101 — au 27 décembre 2026
 
 ## 1. Modalités et hiérarchie des preuves
 
@@ -18,9 +18,9 @@
 | Validation de l’UE | **[CNAM PUBLIC] 10/20 minimum par UE et aucune compensation** entre modules du Master SIBI HTT. | PUB-03, rubrique Modalités d’évaluation |
 | Barème | [A CONFIRMER] points 2027, règle de correction partielle, pénalités et éventuelle pondération des tests ; aucune formule spécifique confirmée par le professeur | FOR-02 ; M1007288 §2 ; anciennes annales |
 | Niveau de détail | [ANNALE] le préambule du corrigé S1 indique que sa rédaction est beaucoup plus détaillée qu'attendu des candidats ; ne garantit aucune tolérance syntaxique en 2027 | COR-01 p. 1 |
-| Périmètre | [OFFICIEL] chapitres 1 à 11 publiés et TD associés ; titres 12–13 visibles sans contenu au 26/12 ; aucune exclusion générale de ces titres annoncée | MOODLE-01, ACT-01 |
+| Périmètre | [OFFICIEL] chapitres 1 à 11 publiés et TD associés ; titres 12–13 visibles sans contenu au 27/12 ; aucune exclusion générale de ces titres annoncée | MOODLE-01, ACT-01 |
 
-**Contradiction apparente à ne pas masquer :** M1007288 est daté du 04/09/2025 et décrit une évaluation principalement via examen plus une petite part de devoirs. L'annonce actuelle FOR-01 précise que le devoir proposé le 25/11/2026 est non évalué. Priorité à cette annonce pour le devoir Pendu. Cela ne démontre ni un coefficient d'examen de 100 %, ni une note éliminatoire, ni l'absence de toute autre activité évaluée. Les tests affichent la meilleure note et un nombre de tentatives autorisées, ce qui ne prouve pas une part dans le résultat UE.
+**Contradiction apparente à ne pas masquer :** M1007288 est daté du 04/09/2025 et décrit une évaluation principalement via examen plus une petite part de devoirs. L'annonce actuelle FOR-01 précise que le devoir proposé le 25/11/2026 est non évalué. La vidéo M1007287, également de la présentation 2025, évoque elle aussi des devoirs à faible pondération : ne pas la prendre pour une consigne récente. Priorité à cette annonce pour le devoir Pendu. Cela ne démontre ni un coefficient d'examen de 100 %, ni une note éliminatoire, ni l'absence de toute autre activité évaluée. Les huit tests revérifiés le 27/12 affichent la meilleure note et 4 tentatives, sauf héritage multiple (7) ; les tests déjà relus sont consignés dans les exercices. Ces modalités internes ne prouvent pas une part dans le résultat UE.
 
 Les trois sujets historiques ont 21 QCM et deux exercices ; les deux sessions réelles affichent des totaux indicatifs de 21 points. Aucun mode officiel de conversion sur 20 ni cotation par proposition n'est donné. Le blanc a un barème ambigu (voir annales). Ne pas bâtir un objectif chiffré sur ces totaux.
 
@@ -59,3 +59,7 @@ Pour viser la validation, sans garantir une note :
 - [SYNTHESE] En Python super() suit le MRO ; l'ordre de recherche en diamant n'est pas simplement « gauche à droite » pour une hiérarchie arbitraire.
 
 Voir la [cartographie précise](COURS/README.md) et la [matrice question → support/TD/correction](MATRICE_ANNALES.csv). Les priorités ne sont ni des points ni une exclusion des notions non rencontrées.
+
+## Actualisation du 27/12
+
+ANN-OFF et FOR-02 relus : aucune nouvelle annonce sur l'horaire, les coefficients, les pénalités, les réponses partiellement correctes ou le matériel électronique. Les chapitres 12–13 restent vides. La transcription de M1007287 confirme que l'épreuve demande d'appliquer les concepts et de lire/critiquer/écrire Java et Python plutôt que recopier un support ; la présentation est ancienne, les précisions du forum 2026 prévalent. Les vidéos M1007293, M1007361 et M1007369 mettent particulièrement l'accent sur le polymorphisme, le contrat et le style objet. Voir [apports vidéo et précisions techniques](COURS/README.md#apports-des-vidéos--lecture-ciblée-du-27122026).

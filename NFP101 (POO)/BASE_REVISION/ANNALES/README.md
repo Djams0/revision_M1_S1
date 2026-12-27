@@ -1,6 +1,6 @@
 # Annales — observations vérifiées
 
-Les trois PDF suivants étaient déjà dans le dépôt. Leurs pages, consignes, titres et questions ont été examinés ; les fichiers ont été récupérés sans changement et leurs empreintes Git vérifiées. Les copies Moodle téléchargées le 26/12 sont octet pour octet identiques aux trois fichiers historiques ; les deux corrigés affichés sur Moodle ont également été lus. On ne reproduit ni les sujets ni leur contenu textuel intégral ici.
+Les trois PDF suivants étaient déjà dans le dépôt. Leurs pages, consignes, titres et questions ont été examinés ; les fichiers ont été récupérés sans changement et leurs empreintes Git vérifiées. Les copies Moodle téléchargées le 26/12 et revérifiées le 27/12 sont octet pour octet identiques aux trois fichiers historiques ; les deux corrigés affichés sur Moodle ont également été lus. On ne reproduit ni les sujets ni leur contenu textuel intégral ici.
 
 | ID | Sujet | Pages | QCM | Exercices non QCM (barème affiché) | Correction |
 |---|---|---:|---|---|---|
@@ -52,6 +52,6 @@ La [matrice CSV](../MATRICE_ANNALES.csv) recense 63 questions QCM + 18 questions
 
 - **COR-00** (7 pages) : la grille QCM figure p. 1 ; p. 2 analyse la violation LSP via préconditions renforcées et comportement/exception incompatibles ; p. 3–7 présente des solutions Java et Python aux capteurs. Le corrigé ne dissipe pas l'ambiguïté du barème du blanc.
 - **COR-01** (15 pages) : grille p. 1, justifications ciblées p. 1–2 ; p. 3–9 contrat, état, collection et comportement polymorphe ; p. 10–15 diagnostic du couplage, interface, implémentation et délégation/injection. Le préambule indique que le corrigé est volontairement beaucoup plus détaillé que ce qui était attendu des candidats. Ne pas prendre la longueur du corrigé pour une obligation de rédaction.
-- **COR-02** : pas de correction de la seconde session affichée sur Moodle ; les compétences mentionnées pour ce sujet sont tirées de l'énoncé et rapprochées des TD actuels, pas d'une correction officielle.
+- **COR-02** : pas de correction de la seconde session affichée sur Moodle, revérifié le 27/12 dans la section annales et les annonces ; les compétences mentionnées pour ce sujet sont tirées de l'énoncé et rapprochées des TD actuels, pas d'une correction officielle.
 
 Pour les trois sessions, les QCM incluent des affirmations vrai/faux et des propositions à sélectionner, avec parfois plusieurs réponses correctes. Aucun barème par bonne/mauvaise case ni règle de pénalité 2027 n'a été publié dans les consignes consultées. Les réponses et le code des corrigés ne sont pas reproduits ici.
